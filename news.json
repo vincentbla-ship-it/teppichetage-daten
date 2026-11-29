@@ -3,8 +3,154 @@
   "id": "neu-2026-11-29",
   "datum": "2026-11-29",
   "art": "neu",
-  "titel": "1 neue Stelle heute",
-  "text": "BCG (1)"
+  "titel": "6 neue Stellen heute",
+  "text": "PwC (4), BCG (2)"
+ },
+ {
+  "id": "neu-2026-11-29-PwC",
+  "datum": "2026-11-29",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
+ },
+ {
+  "id": "presse-6398181",
+  "art": "presse",
+  "datum": "2026-11-26",
+  "titel": "Mittelstand trifft Startup-Dynamik: WIBank-Programm soll hessischen Unternehmen neue Skalierungsimpulse geben",
+  "text": "Wirtschafts- und Infrastrukturbank Hessen: Offenbach am Main (ots) - Hessische Unternehmen mangelt es nicht an Ideen - wohl aber oft an Zeit, Ressourcen und strukturierten Wegen, um aus guten Ansätzen …",
+  "url": "https://www.presseportal.de/pm/103206/6398181",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6398346",
+  "art": "presse",
+  "datum": "2026-11-26",
+  "titel": "Gen Z erhält viel finanzielle Starthilfe - vermisst aber Orientierung beim Umgang mit Geld",
+  "text": "Neue Studie zeigt: 78 Prozent der Gen Z erhalten oder erwarten finanzielle Starthilfe - zugleich fehlte 28 Prozent eine Person, die ihnen den Umgang mit Geld, Sparen und Vorsorge erklärt. Die Gen Z …",
+  "url": "https://www.presseportal.de/pm/76432/6398346",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6398275",
+  "art": "presse",
+  "datum": "2026-11-26",
+  "titel": "DEVK bietet attraktive Verzinsung ihrer Lebensversicherungen für 2027",
+  "text": "Gute Nachrichten für die Altersvorsorge: Die DEVK bietet ihren Kundinnen und Kunden auch 2027 eine attraktive Verzinsung ihrer Lebensversicherungen. Für die Verträge der DEVK Allgemeine Leben AG …",
+  "url": "https://www.presseportal.de/pm/36522/6398275",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6398214",
+  "art": "presse",
+  "datum": "2026-11-26",
+  "titel": "KfW Research: Demografischer Wandel trifft den deutschen Mittelstand besonders hart",
+  "text": "- Alterung der Beschäftigten noch stärker ausgeprägt als in der Gesamtwirtschaft - Besonders in Kleinstunternehmen sind viele Arbeitnehmer älter als 55 Jahre - Innovative und stark digitalisierte …",
+  "url": "https://www.presseportal.de/pm/41193/6398214",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6397566",
+  "art": "presse",
+  "datum": "2026-11-25",
+  "titel": "KfW Research erwartet für Deutschland eine anhaltend hohe Konjunkturdynamik im kommenden Jahr",
+  "text": "- Ökonomen der KfW rechnen für 2026 mit einem preisbereinigten Wachstum von 1,3 Prozent - Für das kommende Jahr bleibt die Prognose bei plus 1,5 Prozent - KfW Research hebt Inflationserwartungen für …",
+  "url": "https://www.presseportal.de/pm/41193/6397566",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6396855",
+  "art": "presse",
+  "datum": "2026-11-24",
+  "titel": "Höherer Auftragseingang und operativ positives Q4-Ergebnis stimmen vorsichtig optimistisch für Geschäftsjahr 2026/2027 / Bertrandt veröffentlicht vorläufige Geschäftsjahreszahlen",
+  "text": "Bertrandt blickt erneut auf ein herausforderndes Geschäftsjahr zurück. Die Gesamtleistung ging im Rahmen der zuletzt gültigen Prognose moderat um ca. 9 Prozent auf 893 Mio. Euro zurück. Das EBIT fiel …",
+  "url": "https://www.presseportal.de/pm/14016/6396855",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6396712",
+  "art": "presse",
+  "datum": "2026-11-24",
+  "titel": "10,5 Millionen Euro für Playbook: Zentrale Steuerung von KI in Pharmaunternehmen",
+  "text": "- Heal Capital führt die jüngste Finanzierungsrunde über acht Millionen Euro an. Bayern Kapital und Bestandsinvestor Capnamic beteiligen sich ebenfalls. Bereits 2025 hatte Playbook 2,5 Millionen Euro …",
+  "url": "https://www.presseportal.de/pm/183987/6396712",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6396657",
+  "art": "presse",
+  "datum": "2026-11-24",
+  "titel": "eventfirst will Firmenveranstaltungen mit KI grundlegend verändern",
+  "text": "Das Berliner Technologieunternehmen hat 4,5 Millionen Euro Pre-Seed-Kapital eingesammelt. Zu den Investoren zählen General Catalyst und GetYourGuide-Mitgründer Johannes Reck. Die Gründer Julian …",
+  "url": "https://www.presseportal.de/pm/183984/6396657",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6396249",
+  "art": "presse",
+  "datum": "2026-11-23",
+  "titel": "Bezahlen als Service-Ökosystem: G+D liefert hochwertige Keramikkarten für das neue N26 Aura Premium-Bankkonto",
+  "text": "Im Wettbewerb um Bankkunden zählt zunehmend, wie Finanzdienstleister ihr Angebot über klassische Kontofunktionen hinaus gestalten. Die führende europäische Digitalbank N26 hat ihr neues Premium-Konto …",
+  "url": "https://www.presseportal.de/pm/32394/6396249",
+  "quelle": "presseportal.de",
+  "firma": "N26"
+ },
+ {
+  "id": "presse-6395751",
+  "art": "presse",
+  "datum": "2026-11-23",
+  "titel": "KfW IPEX-Bank finanziert 50 neue elektrische Triebzüge für nordrhein-westfälischen Schienenpersonennahverkehr",
+  "text": "- KfW IPEX-Bank steuert über 300 Mio. EUR-Darlehen für den Rhein-Ruhr-Express (RRX), Teilnetz B bei - Finanzierung von bis zu 50 neuen elektrischen Triebzügen (EMU) für verschiedene …",
+  "url": "https://www.presseportal.de/pm/69662/6395751",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6393627",
+  "art": "presse",
+  "datum": "2026-11-19",
+  "titel": "KfW Research: Bauhauptgewerbe besonders stark von Fachkräftemangel betroffen",
+  "text": "- 31 Prozent der Unternehmen aus dem Bauhauptgewerbe klagen über fehlendes qualifiziertes Personal - Über alle Branchen hinweg melden 23 Prozent der Unternehmen einen Mangel von Fachkräften  …",
+  "url": "https://www.presseportal.de/pm/41193/6393627",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6393118",
+  "art": "presse",
+  "datum": "2026-11-18",
+  "titel": "Das Portfolio breit aufstellen: Digital in physische Edelmetalle investieren / Investment-App der Liechtensteinischen Landesbank, willbe, erweitert Edelmetallangebot um physisches Silber",
+  "text": "Wer sein Vermögen breit streuen möchte und auch an Edelmetalle denkt, der hat mehr Möglichkeiten als eine Anlage in Gold. Silber, aber auch Platin und Palladium sind in der verarbeitenden Industrie …",
+  "url": "https://www.presseportal.de/pm/165330/6393118",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6392864",
+  "art": "presse",
+  "datum": "2026-11-18",
+  "titel": "KfW fördert erstes Geothermieprojekt unter dem Deutschlandfonds",
+  "text": "- KfW-Darlehen mit Fündigkeitsversicherung finanziert Bohrungen in Bayern - Kooperation von KfW, Bundeswirtschaftsministerium und Munich Re - Sieben weitere Projekte in Prüfung Die KfW fördert …",
+  "url": "https://www.presseportal.de/pm/41193/6392864",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6380060",
+  "art": "presse",
+  "datum": "2026-10-29",
+  "titel": "CFO-Survey: Hohe Erwartungen an KI, aber noch wenig Transparenz bei Nutzen und Kosten",
+  "text": "Während viele Unternehmen in Deutschland KI inzwischen über Pilotprojekte hinaus einsetzen, gelingt der Sprung zur grundlegenden Transformation und umfassenden KI-Nutzung bislang nur wenigen. Ein …",
+  "url": "https://www.presseportal.de/pm/60247/6380060",
+  "quelle": "presseportal.de",
+  "firma": "Deloitte"
+ },
+ {
+  "id": "presse-6326481",
+  "art": "presse",
+  "datum": "2026-08-03",
+  "titel": "Europas Automobilindustrie entgehen Milliardengewinne / Die Abhängigkeit von asiatischen Batterieproduzenten steigt",
+  "text": "- Ohne eine eigene Batteriewertschöpfungskette entgehen europäischen Unternehmen rund 10,5 Milliarden Euro Gewinn. - 77 Prozent der Batterien für Elektrofahrzeuge werden in Asien hergestellt - ein …",
+  "url": "https://www.presseportal.de/pm/60247/6326481",
+  "quelle": "presseportal.de",
+  "firma": "Deloitte"
  },
  {
   "id": "lage-firma",
@@ -12,28 +158,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 56, Deloitte 13 folgen dahinter."
+  "text": "PwC 58, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-11-29",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Wirtschaftsprüfung 38 · Steuern 34 · Banking 11 · Controlling & Finance 6"
+  "text": "Beratung 73 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 11 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-11-29",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Düsseldorf 77 · Frankfurt 76 · München 75 · Berlin 70 · Hamburg 59 · Stuttgart 50"
+  "text": "Frankfurt 80 · Düsseldorf 78 · München 77 · Berlin 72 · Hamburg 61 · Stuttgart 50"
  },
  {
   "id": "lage-art",
   "datum": "2026-11-29",
   "art": "lage",
-  "titel": "98 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 350 Stellen in der App."
+  "titel": "100 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 352 Stellen in der App."
  },
  {
   "id": "neu-2026-11-28",
