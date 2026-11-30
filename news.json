@@ -1,18 +1,18 @@
 [
  {
-  "id": "neu-2026-11-29",
-  "datum": "2026-11-29",
+  "id": "neu-2026-11-30",
+  "datum": "2026-11-30",
   "art": "neu",
-  "titel": "7 neue Stellen heute",
-  "text": "PwC (6), BCG (1)"
+  "titel": "5 neue Stellen heute",
+  "text": "PwC (5)"
  },
  {
-  "id": "neu-2026-11-29-PwC",
-  "datum": "2026-11-29",
+  "id": "neu-2026-11-30-PwC",
+  "datum": "2026-11-30",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Digital Business & Innovation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d)"
  },
  {
   "id": "presse-6398181",
@@ -154,32 +154,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-11-29",
+  "datum": "2026-11-30",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 57, Deloitte 13 folgen dahinter."
+  "text": "PwC 59, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-11-29",
+  "datum": "2026-11-30",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 11 · Controlling & Finance 5"
+  "text": "Beratung 71 · Wirtschaftsprüfung 41 · Steuern 35 · Banking 11 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-11-29",
+  "datum": "2026-11-30",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 78 · Düsseldorf 76 · München 74 · Berlin 69 · Hamburg 59 · Stuttgart 49"
+  "text": "Frankfurt 81 · Düsseldorf 77 · München 76 · Berlin 71 · Hamburg 61 · Stuttgart 50"
  },
  {
   "id": "lage-art",
-  "datum": "2026-11-29",
+  "datum": "2026-11-30",
   "art": "lage",
-  "titel": "101 Praktika und 61 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 350 Stellen in der App."
+  "titel": "100 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 352 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-11-29",
+  "datum": "2026-11-29",
+  "art": "neu",
+  "titel": "7 neue Stellen heute",
+  "text": "PwC (6), BCG (1)"
+ },
+ {
+  "id": "neu-2026-11-29-PwC",
+  "datum": "2026-11-29",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
  },
  {
   "id": "neu-2026-11-28",
@@ -316,20 +331,5 @@
   "art": "neu",
   "titel": "11 neue Stellen heute",
   "text": "PwC (9), ProSiebenSat.1 Media SE (1), BCG (1)"
- },
- {
-  "id": "neu-2026-11-21-PwC",
-  "datum": "2026-11-21",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Financial Due Diligence (w/m/d)"
- },
- {
-  "id": "neu-2026-11-20",
-  "datum": "2026-11-20",
-  "art": "neu",
-  "titel": "33 neue Stellen heute",
-  "text": "PwC (14), LBBW (7), Bosch (3), BCG (2), Celonis (1), Scalable Capital (1)"
  }
 ]
