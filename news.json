@@ -3,16 +3,25 @@
   "id": "neu-2026-11-30",
   "datum": "2026-11-30",
   "art": "neu",
-  "titel": "5 neue Stellen heute",
-  "text": "PwC (5)"
+  "titel": "12 neue Stellen heute",
+  "text": "PwC (7), Scalable Capital (1), Bosch (1), HUK - COBURG (1), LBBW (1), BCG (1)"
  },
  {
   "id": "neu-2026-11-30-PwC",
   "datum": "2026-11-30",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Digital Business & Innovation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d)"
+  "titel": "PwC hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
+ },
+ {
+  "id": "presse-6400268",
+  "art": "presse",
+  "datum": "2026-11-30",
+  "titel": "Umfrage: Stimmung im Mittelstand hellt sich auf / Belastungen bleiben hoch",
+  "text": "BVR Bundesverband der Deutschen Volksbanken und Raiffeisenbanken: Frankfurt am Main/Berlin (ots) - - Geschäftslage steigt drittes Mal in Folge, Erwartungen legen ebenfalls zu - Hohe Energie- und …",
+  "url": "https://www.presseportal.de/pm/40550/6400268",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6398181",
@@ -60,33 +69,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6396855",
-  "art": "presse",
-  "datum": "2026-11-24",
-  "titel": "Höherer Auftragseingang und operativ positives Q4-Ergebnis stimmen vorsichtig optimistisch für Geschäftsjahr 2026/2027 / Bertrandt veröffentlicht vorläufige Geschäftsjahreszahlen",
-  "text": "Bertrandt blickt erneut auf ein herausforderndes Geschäftsjahr zurück. Die Gesamtleistung ging im Rahmen der zuletzt gültigen Prognose moderat um ca. 9 Prozent auf 893 Mio. Euro zurück. Das EBIT fiel …",
-  "url": "https://www.presseportal.de/pm/14016/6396855",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6396712",
-  "art": "presse",
-  "datum": "2026-11-24",
-  "titel": "10,5 Millionen Euro für Playbook: Zentrale Steuerung von KI in Pharmaunternehmen",
-  "text": "- Heal Capital führt die jüngste Finanzierungsrunde über acht Millionen Euro an. Bayern Kapital und Bestandsinvestor Capnamic beteiligen sich ebenfalls. Bereits 2025 hatte Playbook 2,5 Millionen Euro …",
-  "url": "https://www.presseportal.de/pm/183987/6396712",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6396657",
-  "art": "presse",
-  "datum": "2026-11-24",
-  "titel": "eventfirst will Firmenveranstaltungen mit KI grundlegend verändern",
-  "text": "Das Berliner Technologieunternehmen hat 4,5 Millionen Euro Pre-Seed-Kapital eingesammelt. Zu den Investoren zählen General Catalyst und GetYourGuide-Mitgründer Johannes Reck. Die Gründer Julian …",
-  "url": "https://www.presseportal.de/pm/183984/6396657",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6396249",
   "art": "presse",
   "datum": "2026-11-23",
@@ -112,15 +94,6 @@
   "titel": "KfW Research: Bauhauptgewerbe besonders stark von Fachkräftemangel betroffen",
   "text": "- 31 Prozent der Unternehmen aus dem Bauhauptgewerbe klagen über fehlendes qualifiziertes Personal - Über alle Branchen hinweg melden 23 Prozent der Unternehmen einen Mangel von Fachkräften  …",
   "url": "https://www.presseportal.de/pm/41193/6393627",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6393118",
-  "art": "presse",
-  "datum": "2026-11-18",
-  "titel": "Das Portfolio breit aufstellen: Digital in physische Edelmetalle investieren / Investment-App der Liechtensteinischen Landesbank, willbe, erweitert Edelmetallangebot um physisches Silber",
-  "text": "Wer sein Vermögen breit streuen möchte und auch an Edelmetalle denkt, der hat mehr Möglichkeiten als eine Anlage in Gold. Silber, aber auch Platin und Palladium sind in der verarbeitenden Industrie …",
-  "url": "https://www.presseportal.de/pm/165330/6393118",
   "quelle": "presseportal.de"
  },
  {
@@ -158,28 +131,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 59, Deloitte 13 folgen dahinter."
+  "text": "PwC 54, Strategy& 9 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-11-30",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 71 · Wirtschaftsprüfung 41 · Steuern 35 · Banking 11 · Controlling & Finance 6"
+  "text": "Beratung 69 · Wirtschaftsprüfung 38 · Steuern 32 · Banking 11 · Controlling & Finance 5"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-11-30",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 81 · Düsseldorf 77 · München 76 · Berlin 71 · Hamburg 61 · Stuttgart 50"
+  "text": "Düsseldorf 70 · München 69 · Frankfurt 69 · Berlin 62 · Hamburg 51 · Stuttgart 44"
  },
  {
   "id": "lage-art",
   "datum": "2026-11-30",
   "art": "lage",
-  "titel": "100 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 352 Stellen in der App."
+  "titel": "97 Praktika und 58 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 342 Stellen in der App."
  },
  {
   "id": "neu-2026-11-29",
