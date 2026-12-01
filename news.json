@@ -3,16 +3,33 @@
   "id": "neu-2026-12-01",
   "datum": "2026-12-01",
   "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (5), Scalable Capital (1), Bosch (1), LBBW (1)"
+  "titel": "20 neue Stellen heute",
+  "text": "PwC (9), Deloitte (5), Scalable Capital (1), Bosch (1), BMW AG (1), Commerzbank AG (1)"
  },
  {
   "id": "neu-2026-12-01-PwC",
   "datum": "2026-12-01",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
+  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum GenAI Business Development (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-01-Deloitte",
+  "datum": "2026-12-01",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Transfer Pricing (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
+ },
+ {
+  "id": "presse-6401766",
+  "art": "presse",
+  "datum": "2026-12-01",
+  "titel": "Rund 65.000 neue Wohneinheiten / Befristete Effizienzhaus 55-Förderung von KfW und Bundesbauministerium endet erfolgreich",
+  "text": "- Rund 6 Milliarden Euro an zinsverbilligten KfW-Förderkrediten und Zuschüssen für private und gewerbliche Bauherren sowie Kommunen bereitgestellt - KfW-Inlandsvorständin Melanie Kehr: \"Wirksamer …",
+  "url": "https://www.presseportal.de/pm/41193/6401766",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6401125",
@@ -48,24 +65,6 @@
   "titel": "Mittelstand trifft Startup-Dynamik: WIBank-Programm soll hessischen Unternehmen neue Skalierungsimpulse geben",
   "text": "Wirtschafts- und Infrastrukturbank Hessen: Offenbach am Main (ots) - Hessische Unternehmen mangelt es nicht an Ideen - wohl aber oft an Zeit, Ressourcen und strukturierten Wegen, um aus guten Ansätzen …",
   "url": "https://www.presseportal.de/pm/103206/6398181",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6398346",
-  "art": "presse",
-  "datum": "2026-11-26",
-  "titel": "Gen Z erhält viel finanzielle Starthilfe - vermisst aber Orientierung beim Umgang mit Geld",
-  "text": "Neue Studie zeigt: 78 Prozent der Gen Z erhalten oder erwarten finanzielle Starthilfe - zugleich fehlte 28 Prozent eine Person, die ihnen den Umgang mit Geld, Sparen und Vorsorge erklärt. Die Gen Z …",
-  "url": "https://www.presseportal.de/pm/76432/6398346",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6398275",
-  "art": "presse",
-  "datum": "2026-11-26",
-  "titel": "DEVK bietet attraktive Verzinsung ihrer Lebensversicherungen für 2027",
-  "text": "Gute Nachrichten für die Altersvorsorge: Die DEVK bietet ihren Kundinnen und Kunden auch 2027 eine attraktive Verzinsung ihrer Lebensversicherungen. Für die Verträge der DEVK Allgemeine Leben AG …",
-  "url": "https://www.presseportal.de/pm/36522/6398275",
   "quelle": "presseportal.de"
  },
  {
@@ -106,15 +105,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6393627",
-  "art": "presse",
-  "datum": "2026-11-19",
-  "titel": "KfW Research: Bauhauptgewerbe besonders stark von Fachkräftemangel betroffen",
-  "text": "- 31 Prozent der Unternehmen aus dem Bauhauptgewerbe klagen über fehlendes qualifiziertes Personal - Über alle Branchen hinweg melden 23 Prozent der Unternehmen einen Mangel von Fachkräften  …",
-  "url": "https://www.presseportal.de/pm/41193/6393627",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6380060",
   "art": "presse",
   "datum": "2026-10-29",
@@ -130,28 +120,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 56, Strategy& 9 folgen dahinter."
+  "text": "PwC 57, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-01",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 70 · Wirtschaftsprüfung 38 · Steuern 32 · Banking 11 · Controlling & Finance 6"
+  "text": "Beratung 70 · Wirtschaftsprüfung 41 · Steuern 33 · Banking 11 · Controlling & Finance 5"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-01",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 73 · München 72 · Düsseldorf 70 · Berlin 65 · Hamburg 55 · Stuttgart 47"
+  "text": "München 74 · Frankfurt 74 · Düsseldorf 72 · Berlin 67 · Hamburg 56 · Stuttgart 48"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-01",
   "art": "lage",
-  "titel": "101 Praktika und 56 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 350 Stellen in der App."
+  "titel": "97 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 354 Stellen in der App."
  },
  {
   "id": "neu-2026-11-30",
