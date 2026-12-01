@@ -3,8 +3,34 @@
   "id": "neu-2026-12-01",
   "datum": "2026-12-01",
   "art": "neu",
-  "titel": "3 neue Stellen heute",
-  "text": "PwC (2), LBBW (1)"
+  "titel": "8 neue Stellen heute",
+  "text": "PwC (5), Scalable Capital (1), Bosch (1), LBBW (1)"
+ },
+ {
+  "id": "neu-2026-12-01-PwC",
+  "datum": "2026-12-01",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
+ },
+ {
+  "id": "presse-6401125",
+  "art": "presse",
+  "datum": "2026-12-01",
+  "titel": "KfW Research: Unternehmen in Deutschland investieren wieder mehr in den Klimaschutz",
+  "text": "- Nach einem Dämpfer im Vorjahr erhöhen die Unternehmen ihre Klimaschutzinvestitionen leicht auf 83 Milliarden Euro - Großunternehmen treiben Investitionen, im Mittelstand gehen sie zurück  …",
+  "url": "https://www.presseportal.de/pm/41193/6401125",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6401149",
+  "art": "presse",
+  "datum": "2026-12-01",
+  "titel": "KI berät, Krypto vor Aktien: Wie die Generation Z die Geldanlage umkrempelt",
+  "text": "Künstliche Intelligenz gewinnt bei Anlageentscheidungen spürbar an Bedeutung, und Kryptowährungen spielen bei der Altersvorsorge eine wachsende Rolle. Das zeigt eine repräsentative Studie im Auftrag …",
+  "url": "https://www.presseportal.de/pm/80210/6401149",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6400268",
@@ -89,15 +115,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6392864",
-  "art": "presse",
-  "datum": "2026-11-18",
-  "titel": "KfW fördert erstes Geothermieprojekt unter dem Deutschlandfonds",
-  "text": "- KfW-Darlehen mit Fündigkeitsversicherung finanziert Bohrungen in Bayern - Kooperation von KfW, Bundeswirtschaftsministerium und Munich Re - Sieben weitere Projekte in Prüfung Die KfW fördert …",
-  "url": "https://www.presseportal.de/pm/41193/6392864",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6380060",
   "art": "presse",
   "datum": "2026-10-29",
@@ -113,28 +130,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 58, Strategy& 9 folgen dahinter."
+  "text": "PwC 56, Strategy& 9 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-01",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Wirtschaftsprüfung 38 · Steuern 32 · Banking 11 · Controlling & Finance 5"
+  "text": "Beratung 70 · Wirtschaftsprüfung 38 · Steuern 32 · Banking 11 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-01",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Düsseldorf 72 · Frankfurt 72 · München 71 · Berlin 66 · Hamburg 55 · Stuttgart 46"
+  "text": "Frankfurt 73 · München 72 · Düsseldorf 70 · Berlin 65 · Hamburg 55 · Stuttgart 47"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-01",
   "art": "lage",
-  "titel": "100 Praktika und 58 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 351 Stellen in der App."
+  "titel": "101 Praktika und 56 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 350 Stellen in der App."
  },
  {
   "id": "neu-2026-11-30",
