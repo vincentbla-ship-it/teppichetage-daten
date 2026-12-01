@@ -1,18 +1,10 @@
 [
  {
-  "id": "neu-2026-11-30",
-  "datum": "2026-11-30",
+  "id": "neu-2026-12-01",
+  "datum": "2026-12-01",
   "art": "neu",
-  "titel": "28 neue Stellen heute",
-  "text": "PwC (13), Bosch (4), Scalable Capital (2), LBBW (2), Raisin (1), HUK - COBURG (1)"
- },
- {
-  "id": "neu-2026-11-30-PwC",
-  "datum": "2026-11-30",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 13 neue Stellen ausgeschrieben",
-  "text": "Werkstudent Managementunterstützung (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+  "titel": "3 neue Stellen heute",
+  "text": "PwC (2), LBBW (1)"
  },
  {
   "id": "presse-6400268",
@@ -116,43 +108,48 @@
   "firma": "Deloitte"
  },
  {
-  "id": "presse-6326481",
-  "art": "presse",
-  "datum": "2026-08-03",
-  "titel": "Europas Automobilindustrie entgehen Milliardengewinne / Die Abhängigkeit von asiatischen Batterieproduzenten steigt",
-  "text": "- Ohne eine eigene Batteriewertschöpfungskette entgehen europäischen Unternehmen rund 10,5 Milliarden Euro Gewinn. - 77 Prozent der Batterien für Elektrofahrzeuge werden in Asien hergestellt - ein …",
-  "url": "https://www.presseportal.de/pm/60247/6326481",
-  "quelle": "presseportal.de",
-  "firma": "Deloitte"
- },
- {
   "id": "lage-firma",
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 59, Strategy& 9 folgen dahinter."
+  "text": "PwC 58, Strategy& 9 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Wirtschaftsprüfung 40 · Steuern 31 · Banking 12 · Controlling & Finance 5"
+  "text": "Beratung 72 · Wirtschaftsprüfung 38 · Steuern 32 · Banking 11 · Controlling & Finance 5"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 74 · Düsseldorf 73 · München 72 · Berlin 66 · Hamburg 55 · Stuttgart 47"
+  "text": "Düsseldorf 72 · Frankfurt 72 · München 71 · Berlin 66 · Hamburg 55 · Stuttgart 46"
  },
  {
   "id": "lage-art",
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "art": "lage",
-  "titel": "101 Praktika und 59 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 354 Stellen in der App."
+  "titel": "100 Praktika und 58 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 351 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-11-30",
+  "datum": "2026-11-30",
+  "art": "neu",
+  "titel": "28 neue Stellen heute",
+  "text": "PwC (13), Bosch (4), Scalable Capital (2), LBBW (2), Raisin (1), HUK - COBURG (1)"
+ },
+ {
+  "id": "neu-2026-11-30-PwC",
+  "datum": "2026-11-30",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 13 neue Stellen ausgeschrieben",
+  "text": "Werkstudent Managementunterstützung (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
  },
  {
   "id": "neu-2026-11-29",
@@ -289,20 +286,5 @@
   "firma": "PwC",
   "titel": "PwC hat 8 neue Stellen ausgeschrieben",
   "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
- },
- {
-  "id": "neu-2026-11-22-BCG",
-  "datum": "2026-11-22",
-  "art": "neu",
-  "firma": "BCG",
-  "titel": "BCG hat 3 neue Stellen ausgeschrieben",
-  "text": "Working Student—Alumni Relations (all genders) · Working Student - BCG Vantage, Industrial Goods · [Banco de Talentos] Forward Deployed AI Scientist Intern, Brazil - BCG X"
- },
- {
-  "id": "neu-2026-11-21",
-  "datum": "2026-11-21",
-  "art": "neu",
-  "titel": "11 neue Stellen heute",
-  "text": "PwC (9), ProSiebenSat.1 Media SE (1), BCG (1)"
  }
 ]
