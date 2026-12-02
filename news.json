@@ -3,8 +3,24 @@
   "id": "neu-2026-12-02",
   "datum": "2026-12-02",
   "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (4), LBBW (1), Trade Republic (1), BCG (1), BASF SE (1)"
+  "titel": "22 neue Stellen heute",
+  "text": "Deloitte (7), BCG (5), PwC (4), Mercedes-Benz Group AG (2), LBBW (1), Deutsche Bundesbank (1)"
+ },
+ {
+  "id": "neu-2026-12-02-Deloitte",
+  "datum": "2026-12-02",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant Talent Acquisition (m/w/d) · Praktikant M&A / Debt Advisory (m/w/d) · Praktikant Investment Management Advisory (m/w/d)"
+ },
+ {
+  "id": "neu-2026-12-02-BCG",
+  "datum": "2026-12-02",
+  "art": "neu",
+  "firma": "BCG",
+  "titel": "BCG hat 5 neue Stellen ausgeschrieben",
+  "text": "Working Student—Reception (all genders) · Working Student — Controlling (all genders) · Working Student - Strategic Alliances"
  },
  {
   "id": "neu-2026-12-02-PwC",
@@ -140,28 +156,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 58, Deloitte 10 folgen dahinter."
+  "text": "PwC 56, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-02",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 71 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 11 · Controlling & Finance 5"
+  "text": "Beratung 75 · Wirtschaftsprüfung 38 · Steuern 34 · Banking 11 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-02",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 76 · Düsseldorf 74 · Frankfurt 73 · Berlin 67 · Hamburg 57 · Stuttgart 49"
+  "text": "München 79 · Düsseldorf 75 · Frankfurt 74 · Berlin 69 · Hamburg 58 · Stuttgart 51"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-02",
   "art": "lage",
-  "titel": "97 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 350 Stellen in der App."
+  "titel": "101 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 354 Stellen in der App."
  },
  {
   "id": "neu-2026-12-01",
