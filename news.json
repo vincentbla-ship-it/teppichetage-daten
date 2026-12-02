@@ -3,8 +3,8 @@
   "id": "neu-2026-12-02",
   "datum": "2026-12-02",
   "art": "neu",
-  "titel": "5 neue Stellen heute",
-  "text": "PwC (4), BASF SE (1)"
+  "titel": "8 neue Stellen heute",
+  "text": "PwC (4), LBBW (1), Trade Republic (1), BCG (1), BASF SE (1)"
  },
  {
   "id": "neu-2026-12-02-PwC",
@@ -13,6 +13,34 @@
   "firma": "PwC",
   "titel": "PwC hat 4 neue Stellen ausgeschrieben",
   "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Risk & Regulation Banken (w/m/d)"
+ },
+ {
+  "id": "presse-6401983",
+  "art": "presse",
+  "datum": "2026-12-02",
+  "titel": "Aktien des schwedischen Unternehmens Smoltek Nanotech Holding an der Börse Stuttgart handelbar",
+  "text": "Zwei europäische Börsen der Boerse Stuttgart Group kombinieren ihre Services, um schwedischen Wachstumsunternehmen ein einzigartiges Angebot für ein duales Listing zu eröffnen. Die Aktien des …",
+  "url": "https://www.presseportal.de/pm/80210/6401983",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6401982",
+  "art": "presse",
+  "datum": "2026-12-02",
+  "titel": "Respekt-Rente statt Rente mit 63? So finanzieren Sie sich den vorzeitigen Ruhestand selbst",
+  "text": "Die Diskussion um die Zukunft der Rente mit 63 sorgt bei vielen Arbeitnehmern für Verunsicherung. Wer jahrzehntelang gearbeitet hat und sich auf einen früheren Ruhestand freut, muss möglicherweise …",
+  "url": "https://www.presseportal.de/pm/175568/6401982",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6401960",
+  "art": "presse",
+  "datum": "2026-12-02",
+  "titel": "Produktivität in der deutschen Industrie fällt gegenüber Polen, Tschechien und Schweiz stark zurück",
+  "text": "- Produktivität in Deutschland seit 2015 lediglich um rund ein Prozent jährlich gestiegen - Spitzenreiter im OECD-Vergleich verzeichnen bis zu sechs Prozent Produktivitätswachstum. - Umfassende …",
+  "url": "https://www.presseportal.de/pm/60247/6401960",
+  "quelle": "presseportal.de",
+  "firma": "Deloitte"
  },
  {
   "id": "presse-6401766",
@@ -112,28 +140,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 59, Deloitte 10 folgen dahinter."
+  "text": "PwC 58, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-02",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 71 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 12 · Controlling & Finance 5"
+  "text": "Beratung 71 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 11 · Controlling & Finance 5"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-02",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 76 · Frankfurt 75 · Düsseldorf 74 · Berlin 68 · Hamburg 57 · Stuttgart 49"
+  "text": "München 76 · Düsseldorf 74 · Frankfurt 73 · Berlin 67 · Hamburg 57 · Stuttgart 49"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-02",
   "art": "lage",
-  "titel": "99 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 352 Stellen in der App."
+  "titel": "97 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 350 Stellen in der App."
  },
  {
   "id": "neu-2026-12-01",
