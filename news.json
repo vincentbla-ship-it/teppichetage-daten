@@ -3,8 +3,8 @@
   "id": "neu-2026-12-03",
   "datum": "2026-12-03",
   "art": "neu",
-  "titel": "13 neue Stellen heute",
-  "text": "Lidl Dienstleistung GmbH & Co. KG (7), PwC (6)"
+  "titel": "19 neue Stellen heute",
+  "text": "Lidl Dienstleistung GmbH & Co. KG (7), PwC (6), Scalable Capital (2), ECOVIS Bayla Union GmbH (1), Ecovis Deutschland (1), DEG-Deutsche Investitions- und Entwicklungsgesellschaft mbH (1)"
  },
  {
   "id": "neu-2026-12-03-PwC",
@@ -13,6 +13,24 @@
   "firma": "PwC",
   "titel": "PwC hat 6 neue Stellen ausgeschrieben",
   "text": "Praktikant:in / Werkstudent:in Risikomanagement (w/m/d) · Werkstudent Finance (w/m/d) · Praktikum Performance & Restructuring (w/m/d)"
+ },
+ {
+  "id": "presse-6402849",
+  "art": "presse",
+  "datum": "2026-12-03",
+  "titel": "Mirko Sedlacek wird zum 1. Juli 2027 Mitglied des Vorstands der KfW",
+  "text": "- Dienstzeit von Finanz- und Personalvorstand Bernd Loewen endet am 30. Juni 2027 regulär nach 18 Jahren - Vertrag von Melanie Kehr wird zum 1. September 2027 um weitere fünf Jahre verlängert Der …",
+  "url": "https://www.presseportal.de/pm/41193/6402849",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6402741",
+  "art": "presse",
+  "datum": "2026-12-03",
+  "titel": "Studie zum Auslandszahlungsverkehr: Unternehmen erwarten von ihrer Hausbank Sicherheit und Tempo gleichzeitig / Firmenkunden sind bereit, für bessere Leistungen mehr zu bezahlen",
+  "text": "Unternehmen mit Zahlungsströmen außerhalb des Euroraums wickeln diese meist über ihre Hausbank ab. 76 Prozent setzen in Sachen Auslandszahlungsverkehr auf ihr Stamminstitut. Doch die Konkurrenz holt …",
+  "url": "https://www.presseportal.de/pm/104351/6402741",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6401983",
@@ -61,15 +79,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6401149",
-  "art": "presse",
-  "datum": "2026-12-01",
-  "titel": "KI berät, Krypto vor Aktien: Wie die Generation Z die Geldanlage umkrempelt",
-  "text": "Künstliche Intelligenz gewinnt bei Anlageentscheidungen spürbar an Bedeutung, und Kryptowährungen spielen bei der Altersvorsorge eine wachsende Rolle. Das zeigt eine repräsentative Studie im Auftrag …",
-  "url": "https://www.presseportal.de/pm/80210/6401149",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6400268",
   "art": "presse",
   "datum": "2026-11-30",
@@ -97,15 +106,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6397566",
-  "art": "presse",
-  "datum": "2026-11-25",
-  "titel": "KfW Research erwartet für Deutschland eine anhaltend hohe Konjunkturdynamik im kommenden Jahr",
-  "text": "- Ökonomen der KfW rechnen für 2026 mit einem preisbereinigten Wachstum von 1,3 Prozent - Für das kommende Jahr bleibt die Prognose bei plus 1,5 Prozent - KfW Research hebt Inflationserwartungen für …",
-  "url": "https://www.presseportal.de/pm/41193/6397566",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6396249",
   "art": "presse",
   "datum": "2026-11-23",
@@ -114,15 +114,6 @@
   "url": "https://www.presseportal.de/pm/32394/6396249",
   "quelle": "presseportal.de",
   "firma": "N26"
- },
- {
-  "id": "presse-6395751",
-  "art": "presse",
-  "datum": "2026-11-23",
-  "titel": "KfW IPEX-Bank finanziert 50 neue elektrische Triebzüge für nordrhein-westfälischen Schienenpersonennahverkehr",
-  "text": "- KfW IPEX-Bank steuert über 300 Mio. EUR-Darlehen für den Rhein-Ruhr-Express (RRX), Teilnetz B bei - Finanzierung von bis zu 50 neuen elektrischen Triebzügen (EMU) für verschiedene …",
-  "url": "https://www.presseportal.de/pm/69662/6395751",
-  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6380060",
@@ -140,28 +131,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 60, Deloitte 12 folgen dahinter."
+  "text": "PwC 59, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-03",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 76 · Wirtschaftsprüfung 39 · Steuern 34 · Banking 12 · Controlling & Finance 7"
+  "text": "Beratung 77 · Wirtschaftsprüfung 38 · Steuern 36 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-03",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 81 · Düsseldorf 78 · Frankfurt 78 · Berlin 71 · Hamburg 62 · Stuttgart 52"
+  "text": "München 82 · Düsseldorf 79 · Frankfurt 78 · Berlin 72 · Hamburg 62 · Stuttgart 51"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-03",
   "art": "lage",
-  "titel": "102 Praktika und 66 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 363 Stellen in der App."
+  "titel": "101 Praktika und 69 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 365 Stellen in der App."
  },
  {
   "id": "neu-2026-12-02",
