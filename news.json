@@ -1,34 +1,18 @@
 [
  {
-  "id": "neu-2026-12-02",
-  "datum": "2026-12-02",
+  "id": "neu-2026-12-03",
+  "datum": "2026-12-03",
   "art": "neu",
-  "titel": "22 neue Stellen heute",
-  "text": "Deloitte (7), BCG (5), PwC (4), Mercedes-Benz Group AG (2), LBBW (1), Deutsche Bundesbank (1)"
+  "titel": "13 neue Stellen heute",
+  "text": "Lidl Dienstleistung GmbH & Co. KG (7), PwC (6)"
  },
  {
-  "id": "neu-2026-12-02-Deloitte",
-  "datum": "2026-12-02",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant Talent Acquisition (m/w/d) · Praktikant M&A / Debt Advisory (m/w/d) · Praktikant Investment Management Advisory (m/w/d)"
- },
- {
-  "id": "neu-2026-12-02-BCG",
-  "datum": "2026-12-02",
-  "art": "neu",
-  "firma": "BCG",
-  "titel": "BCG hat 5 neue Stellen ausgeschrieben",
-  "text": "Working Student—Reception (all genders) · Working Student — Controlling (all genders) · Working Student - Strategic Alliances"
- },
- {
-  "id": "neu-2026-12-02-PwC",
-  "datum": "2026-12-02",
+  "id": "neu-2026-12-03-PwC",
+  "datum": "2026-12-03",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Risk & Regulation Banken (w/m/d)"
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikant:in / Werkstudent:in Risikomanagement (w/m/d) · Werkstudent Finance (w/m/d) · Praktikum Performance & Restructuring (w/m/d)"
  },
  {
   "id": "presse-6401983",
@@ -152,32 +136,63 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-02",
+  "datum": "2026-12-03",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 56, Deloitte 12 folgen dahinter."
+  "text": "PwC 60, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-02",
+  "datum": "2026-12-03",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 75 · Wirtschaftsprüfung 38 · Steuern 34 · Banking 11 · Controlling & Finance 6"
+  "text": "Beratung 76 · Wirtschaftsprüfung 39 · Steuern 34 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-02",
+  "datum": "2026-12-03",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 79 · Düsseldorf 75 · Frankfurt 74 · Berlin 69 · Hamburg 58 · Stuttgart 51"
+  "text": "München 81 · Düsseldorf 78 · Frankfurt 78 · Berlin 71 · Hamburg 62 · Stuttgart 52"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-02",
+  "datum": "2026-12-03",
   "art": "lage",
-  "titel": "101 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 354 Stellen in der App."
+  "titel": "102 Praktika und 66 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 363 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-02",
+  "datum": "2026-12-02",
+  "art": "neu",
+  "titel": "22 neue Stellen heute",
+  "text": "Deloitte (7), BCG (5), PwC (4), Mercedes-Benz Group AG (2), LBBW (1), Deutsche Bundesbank (1)"
+ },
+ {
+  "id": "neu-2026-12-02-Deloitte",
+  "datum": "2026-12-02",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant Talent Acquisition (m/w/d) · Praktikant M&A / Debt Advisory (m/w/d) · Praktikant Investment Management Advisory (m/w/d)"
+ },
+ {
+  "id": "neu-2026-12-02-BCG",
+  "datum": "2026-12-02",
+  "art": "neu",
+  "firma": "BCG",
+  "titel": "BCG hat 5 neue Stellen ausgeschrieben",
+  "text": "Working Student—Reception (all genders) · Working Student — Controlling (all genders) · Working Student - Strategic Alliances"
+ },
+ {
+  "id": "neu-2026-12-02-PwC",
+  "datum": "2026-12-02",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Risk & Regulation Banken (w/m/d)"
  },
  {
   "id": "neu-2026-12-01",
@@ -299,35 +314,5 @@
   "firma": "PwC",
   "titel": "PwC hat 13 neue Stellen ausgeschrieben",
   "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Agentic Venture Scouting & Sales (w/m/d) · Praktikum Venture Analyst & Development (w/m/d)"
- },
- {
-  "id": "neu-2026-11-24",
-  "datum": "2026-11-24",
-  "art": "neu",
-  "titel": "14 neue Stellen heute",
-  "text": "PwC (8), EY (2), Deloitte (2), Trade Republic (1), Vodafone GmbH (1)"
- },
- {
-  "id": "neu-2026-11-24-PwC",
-  "datum": "2026-11-24",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 8 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikant Automotive Industry (w/m/d) · Praktikum Governance, Internal Audit & Compliance Consulting (w/m/d)"
- },
- {
-  "id": "neu-2026-11-23",
-  "datum": "2026-11-23",
-  "art": "neu",
-  "titel": "23 neue Stellen heute",
-  "text": "BCG (8), PwC (7), PricewaterhouseCoopers GmbH WPG (1), Commerzbank AG (1), Orlen Deutschland (1), Göken, Pollak & Partner Treuhandgesellschaft mbH (1)"
- },
- {
-  "id": "neu-2026-11-23-BCG",
-  "datum": "2026-11-23",
-  "art": "neu",
-  "firma": "BCG",
-  "titel": "BCG hat 8 neue Stellen ausgeschrieben",
-  "text": "Working Student — Tax (all genders) · Working Student - Learning & Development · Working Student — Controlling (all genders)"
  }
 ]
