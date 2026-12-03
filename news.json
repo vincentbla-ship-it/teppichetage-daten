@@ -3,16 +3,16 @@
   "id": "neu-2026-12-03",
   "datum": "2026-12-03",
   "art": "neu",
-  "titel": "19 neue Stellen heute",
-  "text": "Lidl Dienstleistung GmbH & Co. KG (7), PwC (6), Scalable Capital (2), ECOVIS Bayla Union GmbH (1), Ecovis Deutschland (1), DEG-Deutsche Investitions- und Entwicklungsgesellschaft mbH (1)"
+  "titel": "23 neue Stellen heute",
+  "text": "PwC (9), Lidl Dienstleistung GmbH & Co. KG (7), Scalable Capital (2), BMW AG (1), ECOVIS Bayla Union GmbH (1), Ecovis Deutschland (1)"
  },
  {
   "id": "neu-2026-12-03-PwC",
   "datum": "2026-12-03",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikant:in / Werkstudent:in Risikomanagement (w/m/d) · Werkstudent Finance (w/m/d) · Praktikum Performance & Restructuring (w/m/d)"
+  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
+  "text": "Praktikum / Werkstudent Steuerberatung Öffentlicher Sektor (w/m/d) · Praktikum Mergers & Acquisitions Energy (w/m/d) · Praktikant:in / Werkstudent:in Risikomanagement (w/m/d)"
  },
  {
   "id": "presse-6402849",
@@ -106,16 +106,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6396249",
-  "art": "presse",
-  "datum": "2026-11-23",
-  "titel": "Bezahlen als Service-Ökosystem: G+D liefert hochwertige Keramikkarten für das neue N26 Aura Premium-Bankkonto",
-  "text": "Im Wettbewerb um Bankkunden zählt zunehmend, wie Finanzdienstleister ihr Angebot über klassische Kontofunktionen hinaus gestalten. Die führende europäische Digitalbank N26 hat ihr neues Premium-Konto …",
-  "url": "https://www.presseportal.de/pm/32394/6396249",
-  "quelle": "presseportal.de",
-  "firma": "N26"
- },
- {
   "id": "presse-6380060",
   "art": "presse",
   "datum": "2026-10-29",
@@ -131,28 +121,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 59, Deloitte 12 folgen dahinter."
+  "text": "PwC 56, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-03",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 77 · Wirtschaftsprüfung 38 · Steuern 36 · Banking 12 · Controlling & Finance 7"
+  "text": "Beratung 72 · Wirtschaftsprüfung 39 · Steuern 36 · Banking 13 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-03",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 82 · Düsseldorf 79 · Frankfurt 78 · Berlin 72 · Hamburg 62 · Stuttgart 51"
+  "text": "München 76 · Düsseldorf 75 · Frankfurt 73 · Berlin 70 · Hamburg 56 · Stuttgart 49"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-03",
   "art": "lage",
-  "titel": "101 Praktika und 69 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 365 Stellen in der App."
+  "titel": "98 Praktika und 69 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 362 Stellen in der App."
  },
  {
   "id": "neu-2026-12-02",
