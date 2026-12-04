@@ -3,16 +3,25 @@
   "id": "neu-2026-12-04",
   "datum": "2026-12-04",
   "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (8)"
+  "titel": "11 neue Stellen heute",
+  "text": "PwC (6), EY GmbH & Co. KG WPG (2), Schleich GmbH (1), BCG (1), Allianz (1)"
  },
  {
   "id": "neu-2026-12-04-PwC",
   "datum": "2026-12-04",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 8 neue Stellen ausgeschrieben",
-  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Werkstudent - Technology Risk Management (w/m/d)"
+ },
+ {
+  "id": "presse-6403826",
+  "art": "presse",
+  "datum": "2026-12-04",
+  "titel": "R+V erhöht die Gesamtverzinsung für 2027",
+  "text": "Kundinnen und Kunden der R+V Lebensversicherung AG erhalten im kommenden Jahr eine Gesamtverzinsung von bis zu 3,15 Prozent. Die R+V Lebensversicherung erhöht die Gesamtverzinsung für das Jahr 2027 …",
+  "url": "https://www.presseportal.de/pm/61791/6403826",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6402849",
@@ -39,15 +48,6 @@
   "titel": "Aktien des schwedischen Unternehmens Smoltek Nanotech Holding an der Börse Stuttgart handelbar",
   "text": "Zwei europäische Börsen der Boerse Stuttgart Group kombinieren ihre Services, um schwedischen Wachstumsunternehmen ein einzigartiges Angebot für ein duales Listing zu eröffnen. Die Aktien des …",
   "url": "https://www.presseportal.de/pm/80210/6401983",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6401982",
-  "art": "presse",
-  "datum": "2026-12-02",
-  "titel": "Respekt-Rente statt Rente mit 63? So finanzieren Sie sich den vorzeitigen Ruhestand selbst",
-  "text": "Die Diskussion um die Zukunft der Rente mit 63 sorgt bei vielen Arbeitnehmern für Verunsicherung. Wer jahrzehntelang gearbeitet hat und sich auf einen früheren Ruhestand freut, muss möglicherweise …",
-  "url": "https://www.presseportal.de/pm/175568/6401982",
   "quelle": "presseportal.de"
  },
  {
@@ -120,29 +120,29 @@
   "datum": "2026-12-04",
   "art": "lage",
   "firma": "EY",
-  "titel": "EY sucht gerade am meisten: 67 offene Stellen",
-  "text": "PwC 63, Deloitte 12 folgen dahinter."
+  "titel": "EY sucht gerade am meisten: 65 offene Stellen",
+  "text": "PwC 60, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-04",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 78 · Wirtschaftsprüfung 38 · Steuern 37 · Banking 12 · Controlling & Finance 6"
+  "text": "Beratung 75 · Steuern 36 · Wirtschaftsprüfung 36 · Banking 13 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-04",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 81 · Frankfurt 80 · Düsseldorf 78 · Berlin 74 · Hamburg 62 · Stuttgart 52"
+  "text": "München 77 · Düsseldorf 76 · Frankfurt 76 · Berlin 71 · Hamburg 58 · Stuttgart 47"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-04",
   "art": "lage",
-  "titel": "103 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 364 Stellen in der App."
+  "titel": "102 Praktika und 65 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 363 Stellen in der App."
  },
  {
   "id": "neu-2026-12-03",
