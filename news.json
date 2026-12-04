@@ -3,16 +3,24 @@
   "id": "neu-2026-12-04",
   "datum": "2026-12-04",
   "art": "neu",
-  "titel": "11 neue Stellen heute",
-  "text": "PwC (6), EY GmbH & Co. KG WPG (2), Schleich GmbH (1), BCG (1), Allianz (1)"
+  "titel": "22 neue Stellen heute",
+  "text": "PwC (10), Deloitte (6), BCG (2), Trade Republic (1), Bosch (1), Schleich GmbH (1)"
  },
  {
   "id": "neu-2026-12-04-PwC",
   "datum": "2026-12-04",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Werkstudent - Technology Risk Management (w/m/d)"
+  "titel": "PwC hat 10 neue Stellen ausgeschrieben",
+  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+ },
+ {
+  "id": "neu-2026-12-04-Deloitte",
+  "datum": "2026-12-04",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d) · Praktikant/ Werkstudent Internationale Mitarbeiterentsendung - Tax (m/w/d) · Praktikant / Werkstudent Audit - Center of Competence Data Analytics (m/w/d)"
  },
  {
   "id": "presse-6403826",
@@ -39,15 +47,6 @@
   "titel": "Studie zum Auslandszahlungsverkehr: Unternehmen erwarten von ihrer Hausbank Sicherheit und Tempo gleichzeitig / Firmenkunden sind bereit, für bessere Leistungen mehr zu bezahlen",
   "text": "Unternehmen mit Zahlungsströmen außerhalb des Euroraums wickeln diese meist über ihre Hausbank ab. 76 Prozent setzen in Sachen Auslandszahlungsverkehr auf ihr Stamminstitut. Doch die Konkurrenz holt …",
   "url": "https://www.presseportal.de/pm/104351/6402741",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6401983",
-  "art": "presse",
-  "datum": "2026-12-02",
-  "titel": "Aktien des schwedischen Unternehmens Smoltek Nanotech Holding an der Börse Stuttgart handelbar",
-  "text": "Zwei europäische Börsen der Boerse Stuttgart Group kombinieren ihre Services, um schwedischen Wachstumsunternehmen ein einzigartiges Angebot für ein duales Listing zu eröffnen. Die Aktien des …",
-  "url": "https://www.presseportal.de/pm/80210/6401983",
   "quelle": "presseportal.de"
  },
  {
@@ -121,28 +120,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 60, Deloitte 12 folgen dahinter."
+  "text": "PwC 61, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-04",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 75 · Steuern 36 · Wirtschaftsprüfung 36 · Banking 13 · Controlling & Finance 7"
+  "text": "Beratung 74 · Wirtschaftsprüfung 41 · Steuern 34 · Banking 13 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-04",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 77 · Düsseldorf 76 · Frankfurt 76 · Berlin 71 · Hamburg 58 · Stuttgart 47"
+  "text": "München 80 · Düsseldorf 78 · Frankfurt 78 · Berlin 72 · Hamburg 60 · Stuttgart 50"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-04",
   "art": "lage",
-  "titel": "102 Praktika und 65 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 363 Stellen in der App."
+  "titel": "102 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 364 Stellen in der App."
  },
  {
   "id": "neu-2026-12-03",
