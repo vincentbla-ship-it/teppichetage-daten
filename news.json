@@ -3,8 +3,16 @@
   "id": "neu-2026-12-05",
   "datum": "2026-12-05",
   "art": "neu",
-  "titel": "1 neue Stelle heute",
-  "text": "PwC (1)"
+  "titel": "8 neue Stellen heute",
+  "text": "PwC (7), BCG (1)"
+ },
+ {
+  "id": "neu-2026-12-05-PwC",
+  "datum": "2026-12-05",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
  },
  {
   "id": "presse-6403826",
@@ -104,28 +112,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 56, Deloitte 13 folgen dahinter."
+  "text": "PwC 58, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-05",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 71 · Wirtschaftsprüfung 39 · Steuern 34 · Banking 13 · Controlling & Finance 8"
+  "text": "Beratung 74 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-05",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 77 · Düsseldorf 75 · Frankfurt 74 · Berlin 69 · Hamburg 56 · Stuttgart 49"
+  "text": "München 78 · Düsseldorf 76 · Frankfurt 75 · Berlin 71 · Hamburg 59 · Stuttgart 49"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-05",
   "art": "lage",
-  "titel": "98 Praktika und 67 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 359 Stellen in der App."
+  "titel": "100 Praktika und 67 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 361 Stellen in der App."
  },
  {
   "id": "neu-2026-12-04",
