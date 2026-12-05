@@ -1,26 +1,10 @@
 [
  {
-  "id": "neu-2026-12-04",
-  "datum": "2026-12-04",
+  "id": "neu-2026-12-05",
+  "datum": "2026-12-05",
   "art": "neu",
-  "titel": "22 neue Stellen heute",
-  "text": "PwC (10), Deloitte (6), BCG (2), Trade Republic (1), Bosch (1), Schleich GmbH (1)"
- },
- {
-  "id": "neu-2026-12-04-PwC",
-  "datum": "2026-12-04",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 10 neue Stellen ausgeschrieben",
-  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
- },
- {
-  "id": "neu-2026-12-04-Deloitte",
-  "datum": "2026-12-04",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d) · Praktikant/ Werkstudent Internationale Mitarbeiterentsendung - Tax (m/w/d) · Praktikant / Werkstudent Audit - Center of Competence Data Analytics (m/w/d)"
+  "titel": "2 neue Stellen heute",
+  "text": "PwC (2)"
  },
  {
   "id": "presse-6403826",
@@ -116,7 +100,7 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-04",
+  "datum": "2026-12-05",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
@@ -124,24 +108,47 @@
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-04",
+  "datum": "2026-12-05",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 74 · Wirtschaftsprüfung 41 · Steuern 34 · Banking 13 · Controlling & Finance 8"
+  "text": "Beratung 73 · Wirtschaftsprüfung 40 · Steuern 36 · Banking 13 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-04",
+  "datum": "2026-12-05",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 80 · Düsseldorf 78 · Frankfurt 78 · Berlin 72 · Hamburg 60 · Stuttgart 50"
+  "text": "München 81 · Düsseldorf 79 · Frankfurt 78 · Berlin 72 · Hamburg 60 · Stuttgart 50"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-04",
+  "datum": "2026-12-05",
   "art": "lage",
-  "titel": "102 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
+  "titel": "101 Praktika und 69 Werkstudentenjobs bei Top-Arbeitgebern",
   "text": "Insgesamt 364 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-04",
+  "datum": "2026-12-04",
+  "art": "neu",
+  "titel": "22 neue Stellen heute",
+  "text": "PwC (10), Deloitte (6), BCG (2), Trade Republic (1), Bosch (1), Schleich GmbH (1)"
+ },
+ {
+  "id": "neu-2026-12-04-PwC",
+  "datum": "2026-12-04",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 10 neue Stellen ausgeschrieben",
+  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+ },
+ {
+  "id": "neu-2026-12-04-Deloitte",
+  "datum": "2026-12-04",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d) · Praktikant/ Werkstudent Internationale Mitarbeiterentsendung - Tax (m/w/d) · Praktikant / Werkstudent Audit - Center of Competence Data Analytics (m/w/d)"
  },
  {
   "id": "neu-2026-12-03",
@@ -271,28 +278,5 @@
   "firma": "PwC",
   "titel": "PwC hat 7 neue Stellen ausgeschrieben",
   "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Governance, Internal Audit & Compliance Consulting (w/m/d) · Praktikum Innovationsprojekte (w/m/d)"
- },
- {
-  "id": "neu-2026-11-27-Deloitte",
-  "datum": "2026-11-27",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
-  "text": "Werkstudent Tax Innovation - Garage for Tax & Legal (m/w/d) · Praktikant / Werkstudent Transfer Pricing (m/w/d) · Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d)"
- },
- {
-  "id": "neu-2026-11-26",
-  "datum": "2026-11-26",
-  "art": "neu",
-  "titel": "19 neue Stellen heute",
-  "text": "PwC (12), Bosch (4), Tchibo GmbH Abteilung HRO/HRO-P (1), Robert Bosch GmbH (1), PricewaterhouseCoopers GmbH WPG (1)"
- },
- {
-  "id": "neu-2026-11-26-PwC",
-  "datum": "2026-11-26",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 12 neue Stellen ausgeschrieben",
-  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
  }
 ]
