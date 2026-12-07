@@ -1,18 +1,71 @@
 [
  {
-  "id": "neu-2026-12-06",
-  "datum": "2026-12-06",
+  "id": "neu-2026-12-07",
+  "datum": "2026-12-07",
   "art": "neu",
-  "titel": "9 neue Stellen heute",
-  "text": "PwC (5), VistaroX GmbH (1), BCG (1), Ottobock SE & Co. KGaA (1), Steuerberater Natalia Karnaukh (1)"
+  "titel": "13 neue Stellen heute",
+  "text": "PwC (5), Deloitte (3), Lazard (1), Bosch (1), LBBW (1), Allianz (1)"
  },
  {
-  "id": "neu-2026-12-06-PwC",
-  "datum": "2026-12-06",
+  "id": "neu-2026-12-07-PwC",
+  "datum": "2026-12-07",
   "art": "neu",
   "firma": "PwC",
   "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikum Mergers & Acquisitions Energy (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
+  "text": "Praktikum Value Analytics (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-07-Deloitte",
+  "datum": "2026-12-07",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Innovation & Technology - Tax & Legal (m/w/d) · Praktikant Accounting & Regulatory Advisory - Financial Services (w/m/d) · Praktikant Finance Transformation / Consulting (m/w/d)"
+ },
+ {
+  "id": "presse-6404880",
+  "art": "presse",
+  "datum": "2026-12-07",
+  "titel": "XTB-Studie: Deutsche haben erstmals drei Billionen Euro bei Banken angelegt - aber über eine Billion Euro wird überhaupt nicht verzinst",
+  "text": "- Studie von XTB mit Unterstützung von Barkow Consulting zu Bankeinlagen deutscher Privatanleger offenbart durchschnittliche Verzinsung von nur 0,89 Prozent. - Nur noch 23,4 Prozent der neuen …",
+  "url": "https://www.presseportal.de/pm/172482/6404880",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6404940",
+  "art": "presse",
+  "datum": "2026-12-07",
+  "titel": "DEG finanziert energieeffizientes Rechenzentrum in Usbekistan",
+  "text": "DEG - Deutsche Investitions- und Entwicklungsgesellschaft: Köln (ots) - - Langfristiges Darlehen über 25,5 Mio. US-Dollar für DataVolt - Förderung digitaler Infrastruktur in Taschkent - Erster …",
+  "url": "https://www.presseportal.de/pm/6681/6404940",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6404818",
+  "art": "presse",
+  "datum": "2026-12-07",
+  "titel": "Ruhige Hand in turbulenten Zeiten / Itzehoer Aktien Club zeigt, welche Gefahr an der Börse lauert",
+  "text": "Die technologische Entwicklung macht die Welt immer schneller. Und verwundbarer - das zeigte Mitte November der weltweite Ausfall bei Microsoft, zudem erhöht Künstliche Intelligenz das Risiko großer …",
+  "url": "https://www.presseportal.de/pm/118553/6404818",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6404809",
+  "art": "presse",
+  "datum": "2026-12-07",
+  "titel": "Neun führende globale Finanzinstitute investieren in Seturion, um paneuropäische Industrielösung für digitales Settlement aufzubauen",
+  "text": "Seturion - die paneuropäische digitale Settlement-Plattform, die im vergangenen Jahr von der Boerse Stuttgart Group gegründet wurde - hat eine Investment-Runde unter der Führung von Nasdaq Ventures …",
+  "url": "https://www.presseportal.de/pm/80210/6404809",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6404878",
+  "art": "presse",
+  "datum": "2026-12-07",
+  "titel": "KfW Research: Fast die Hälfte der Gründenden nutzt künstliche Intelligenz",
+  "text": "- KI-Helfer wie ChatGPT und Gemini werden bei der Gründung oder Gründungsvorbereitung eingesetzt - Männer nutzen KI-Anwendungen häufiger als Frauen, jüngere Menschen häufiger als ältere - Positiver …",
+  "url": "https://www.presseportal.de/pm/41193/6404878",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6403826",
@@ -79,24 +132,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6398181",
-  "art": "presse",
-  "datum": "2026-11-26",
-  "titel": "Mittelstand trifft Startup-Dynamik: WIBank-Programm soll hessischen Unternehmen neue Skalierungsimpulse geben",
-  "text": "Wirtschafts- und Infrastrukturbank Hessen: Offenbach am Main (ots) - Hessische Unternehmen mangelt es nicht an Ideen - wohl aber oft an Zeit, Ressourcen und strukturierten Wegen, um aus guten Ansätzen …",
-  "url": "https://www.presseportal.de/pm/103206/6398181",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6398214",
-  "art": "presse",
-  "datum": "2026-11-26",
-  "titel": "KfW Research: Demografischer Wandel trifft den deutschen Mittelstand besonders hart",
-  "text": "- Alterung der Beschäftigten noch stärker ausgeprägt als in der Gesamtwirtschaft - Besonders in Kleinstunternehmen sind viele Arbeitnehmer älter als 55 Jahre - Innovative und stark digitalisierte …",
-  "url": "https://www.presseportal.de/pm/41193/6398214",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6380060",
   "art": "presse",
   "datum": "2026-10-29",
@@ -108,32 +143,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 60, Deloitte 13 folgen dahinter."
+  "text": "PwC 61, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 73 · Wirtschaftsprüfung 40 · Steuern 34 · Banking 13 · Controlling & Finance 8"
+  "text": "Beratung 78 · Wirtschaftsprüfung 37 · Steuern 36 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 80 · Düsseldorf 78 · Frankfurt 78 · Berlin 73 · Hamburg 61 · Stuttgart 48"
+  "text": "München 81 · Frankfurt 80 · Düsseldorf 78 · Berlin 73 · Hamburg 62 · Stuttgart 50"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-06",
+  "datum": "2026-12-07",
   "art": "lage",
-  "titel": "100 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
+  "titel": "102 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
   "text": "Insgesamt 365 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-06",
+  "datum": "2026-12-06",
+  "art": "neu",
+  "titel": "9 neue Stellen heute",
+  "text": "PwC (5), VistaroX GmbH (1), BCG (1), Ottobock SE & Co. KGaA (1), Steuerberater Natalia Karnaukh (1)"
+ },
+ {
+  "id": "neu-2026-12-06-PwC",
+  "datum": "2026-12-06",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikum Mergers & Acquisitions Energy (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
  },
  {
   "id": "neu-2026-12-05",
@@ -271,20 +321,5 @@
   "firma": "PwC",
   "titel": "PwC hat 6 neue Stellen ausgeschrieben",
   "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
- },
- {
-  "id": "neu-2026-11-28",
-  "datum": "2026-11-28",
-  "art": "neu",
-  "titel": "5 neue Stellen heute",
-  "text": "PwC (4), ifm group services gmbh (1)"
- },
- {
-  "id": "neu-2026-11-28-PwC",
-  "datum": "2026-11-28",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Innovationsprojekte (w/m/d)"
  }
 ]
