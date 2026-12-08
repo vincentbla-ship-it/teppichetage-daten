@@ -3,24 +3,69 @@
   "id": "neu-2026-12-08",
   "datum": "2026-12-08",
   "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (4), BCG (3), Vodafone GmbH (1)"
+  "titel": "31 neue Stellen heute",
+  "text": "PwC (8), Deloitte (8), PricewaterhouseCoopers GmbH WPG (5), LBBW (2), Bosch (2), Scalable Capital (1)"
  },
  {
   "id": "neu-2026-12-08-PwC",
   "datum": "2026-12-08",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikum GenAI Business Development (w/m/d) · Praktikum Learning & Development (w/m/d) · Praktikum / Werkstudent Tax Compliance Consulting (w/m/d)"
+  "titel": "PwC hat 8 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum GenAI Business Development (w/m/d) · Praktikum Innovationsprojekte (w/m/d)"
  },
  {
-  "id": "neu-2026-12-08-BCG",
+  "id": "neu-2026-12-08-Deloitte",
   "datum": "2026-12-08",
   "art": "neu",
-  "firma": "BCG",
-  "titel": "BCG hat 3 neue Stellen ausgeschrieben",
-  "text": "Working Student — Controlling (all genders) · Working Student—Alumni Relations (all genders) · Working Student - BCG Vantage, Industrial Goods"
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 8 neue Stellen ausgeschrieben",
+  "text": "Praktikant Steuerberatung - Tax (m/w/d) · Werkstudent / Praktikant Regulatory & Compliance (m/w/d) · Praktikant / Werkstudent IT-Audit - Financial Services (m/w/d)"
+ },
+ {
+  "id": "presse-6406108",
+  "art": "presse",
+  "datum": "2026-12-08",
+  "titel": "KI und Demografie verschärfen Fachkräftemangel im deutschen Bankensektor",
+  "text": "Der deutsche Bankensektor steht vor einem tiefgreifenden Wandel seiner Beschäftigungsstruktur. Während die Zahl der Beschäftigten seit Jahren zurückgeht, verlagert sich der Bedarf an Arbeitskräften …",
+  "url": "https://www.presseportal.de/pm/119614/6406108",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6406044",
+  "art": "presse",
+  "datum": "2026-12-08",
+  "titel": "KfW plant 2027 Mittelaufnahme von 90 bis 95 Milliarden Euro",
+  "text": "- Starkes Fördergeschäft sorgt weiterhin für hohen Mittelbedarf - Neue DLT-Anleihen geplant: Nächster Skalierungsschritt durch Fokus auf Liquidität - Weitere Investitionen in Verbriefungen zur …",
+  "url": "https://www.presseportal.de/pm/41193/6406044",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6405833",
+  "art": "presse",
+  "datum": "2026-12-08",
+  "titel": "Haspa ernennt neuen Vorstandssprecher: Olaf Oesterhelweg übernimmt Staffelstab von Harald Vogelsang",
+  "text": "Die Vorstände der HASPA Finanzholding und der Hamburger Sparkasse haben Dr. Olaf Oesterhelweg mit Wirkung zum 1. Januar 2027 einstimmig zu ihrem neuen Sprecher bestimmt. Der langjährige …",
+  "url": "https://www.presseportal.de/pm/56912/6405833",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6405863",
+  "art": "presse",
+  "datum": "2026-12-08",
+  "titel": "Bertelsmann schließt Boost+-Strategie mit Investitionen von über 10 Mrd. Euro ab",
+  "text": "- Allein 2026 rund 3 Mrd. Euro investiert - Umsatzwachstum der Boost-Geschäfte 2026 bei 8 Prozent - Strategische Meilensteine in allen Wachstumsprioritäten - von RTL/Sky und BMG/Concord bis zum Ausbau …",
+  "url": "https://www.presseportal.de/pm/7842/6405863",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6405747",
+  "art": "presse",
+  "datum": "2026-12-08",
+  "titel": "Fondspolicen: Vermittler stellen hohe Anforderungen an Investmentangebot und Expertise der Versicherer / Umfrage von Liechtenstein Life",
+  "text": "- 93,8 % der Befragten bewerten die Qualität der angebotenen Fonds und Anlagestrategien als wichtig oder sehr wichtig. - Rund neun von zehn Vermittlern legen Wert auf ein breites, flexibel …",
+  "url": "https://www.presseportal.de/pm/163540/6405747",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6404880",
@@ -41,39 +86,12 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6404818",
-  "art": "presse",
-  "datum": "2026-12-07",
-  "titel": "Ruhige Hand in turbulenten Zeiten / Itzehoer Aktien Club zeigt, welche Gefahr an der Börse lauert",
-  "text": "Die technologische Entwicklung macht die Welt immer schneller. Und verwundbarer - das zeigte Mitte November der weltweite Ausfall bei Microsoft, zudem erhöht Künstliche Intelligenz das Risiko großer …",
-  "url": "https://www.presseportal.de/pm/118553/6404818",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6404809",
-  "art": "presse",
-  "datum": "2026-12-07",
-  "titel": "Neun führende globale Finanzinstitute investieren in Seturion, um paneuropäische Industrielösung für digitales Settlement aufzubauen",
-  "text": "Seturion - die paneuropäische digitale Settlement-Plattform, die im vergangenen Jahr von der Boerse Stuttgart Group gegründet wurde - hat eine Investment-Runde unter der Führung von Nasdaq Ventures …",
-  "url": "https://www.presseportal.de/pm/80210/6404809",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6404878",
   "art": "presse",
   "datum": "2026-12-07",
   "titel": "KfW Research: Fast die Hälfte der Gründenden nutzt künstliche Intelligenz",
   "text": "- KI-Helfer wie ChatGPT und Gemini werden bei der Gründung oder Gründungsvorbereitung eingesetzt - Männer nutzen KI-Anwendungen häufiger als Frauen, jüngere Menschen häufiger als ältere - Positiver …",
   "url": "https://www.presseportal.de/pm/41193/6404878",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6403826",
-  "art": "presse",
-  "datum": "2026-12-04",
-  "titel": "R+V erhöht die Gesamtverzinsung für 2027",
-  "text": "Kundinnen und Kunden der R+V Lebensversicherung AG erhalten im kommenden Jahr eine Gesamtverzinsung von bis zu 3,15 Prozent. Die R+V Lebensversicherung erhöht die Gesamtverzinsung für das Jahr 2027 …",
-  "url": "https://www.presseportal.de/pm/61791/6403826",
   "quelle": "presseportal.de"
  },
  {
@@ -114,24 +132,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6401125",
-  "art": "presse",
-  "datum": "2026-12-01",
-  "titel": "KfW Research: Unternehmen in Deutschland investieren wieder mehr in den Klimaschutz",
-  "text": "- Nach einem Dämpfer im Vorjahr erhöhen die Unternehmen ihre Klimaschutzinvestitionen leicht auf 83 Milliarden Euro - Großunternehmen treiben Investitionen, im Mittelstand gehen sie zurück  …",
-  "url": "https://www.presseportal.de/pm/41193/6401125",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6400268",
-  "art": "presse",
-  "datum": "2026-11-30",
-  "titel": "Umfrage: Stimmung im Mittelstand hellt sich auf / Belastungen bleiben hoch",
-  "text": "BVR Bundesverband der Deutschen Volksbanken und Raiffeisenbanken: Frankfurt am Main/Berlin (ots) - - Geschäftslage steigt drittes Mal in Folge, Erwartungen legen ebenfalls zu - Hohe Energie- und …",
-  "url": "https://www.presseportal.de/pm/40550/6400268",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6380060",
   "art": "presse",
   "datum": "2026-10-29",
@@ -147,28 +147,36 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 60, Deloitte 13 folgen dahinter."
+  "text": "PwC 63, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-08",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 79 · Wirtschaftsprüfung 37 · Steuern 35 · Banking 12 · Controlling & Finance 8"
+  "text": "Beratung 77 · Wirtschaftsprüfung 38 · Steuern 36 · Banking 14 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-08",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 81 · Düsseldorf 80 · Frankfurt 77 · Berlin 70 · Hamburg 58 · Stuttgart 47"
+  "text": "München 82 · Frankfurt 80 · Düsseldorf 80 · Berlin 74 · Hamburg 61 · Stuttgart 50"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-08",
   "art": "lage",
-  "titel": "104 Praktika und 67 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 365 Stellen in der App."
+  "titel": "105 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 373 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-08-BCG",
+  "datum": "2026-12-08",
+  "art": "neu",
+  "firma": "BCG",
+  "titel": "BCG hat 3 neue Stellen ausgeschrieben",
+  "text": "Working Student — Controlling (all genders) · Working Student—Alumni Relations (all genders) · Working Student - BCG Vantage, Industrial Goods"
  },
  {
   "id": "neu-2026-12-07",
@@ -314,12 +322,5 @@
   "firma": "Deloitte",
   "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
   "text": "Praktikant / Werkstudent Transfer Pricing (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
- },
- {
-  "id": "neu-2026-11-30",
-  "datum": "2026-11-30",
-  "art": "neu",
-  "titel": "28 neue Stellen heute",
-  "text": "PwC (13), Bosch (4), Scalable Capital (2), LBBW (2), Raisin (1), HUK - COBURG (1)"
  }
 ]
