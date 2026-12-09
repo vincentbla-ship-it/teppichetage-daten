@@ -1,26 +1,55 @@
 [
  {
-  "id": "neu-2026-12-08",
-  "datum": "2026-12-08",
+  "id": "neu-2026-12-09",
+  "datum": "2026-12-09",
   "art": "neu",
-  "titel": "31 neue Stellen heute",
-  "text": "PwC (8), Deloitte (8), PricewaterhouseCoopers GmbH WPG (5), LBBW (2), Bosch (2), Scalable Capital (1)"
+  "titel": "8 neue Stellen heute",
+  "text": "PwC (2), Mercedes-Benz Group AG (1), DTD Dental Team Deutschland GmbH (1), plusserver GmbH (1), Celonis (1), Banxware (1)"
  },
  {
-  "id": "neu-2026-12-08-PwC",
-  "datum": "2026-12-08",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 8 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum GenAI Business Development (w/m/d) · Praktikum Innovationsprojekte (w/m/d)"
+  "id": "presse-6406989",
+  "art": "presse",
+  "datum": "2026-12-09",
+  "titel": "Alternative Funds lanciert den Stability Arbitrage Fund mit komplementären Anlagestrategien",
+  "text": "Der niederländische Fondsmanager Alternative Funds B.V. hat den Stability Arbitrage Fund zum 1. Dezember 2026 zur Zeichnung geöffnet. Mit der Einführung dieses Fonds bietet der Fondsmanager Anlegern …",
+  "url": "https://www.presseportal.de/pm/184114/6406989",
+  "quelle": "presseportal.de"
  },
  {
-  "id": "neu-2026-12-08-Deloitte",
-  "datum": "2026-12-08",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 8 neue Stellen ausgeschrieben",
-  "text": "Praktikant Steuerberatung - Tax (m/w/d) · Werkstudent / Praktikant Regulatory & Compliance (m/w/d) · Praktikant / Werkstudent IT-Audit - Financial Services (m/w/d)"
+  "id": "presse-6406682",
+  "art": "presse",
+  "datum": "2026-12-09",
+  "titel": "TradeStation Europe öffnet mit der Ausweitung der US-Börsenzeiten den gesamten europäischen Handelstag für US-Aktien",
+  "text": "Europäische Kunden können zugelassene US-Aktien an fünf Tagen pro Woche 23 Stunden täglich handeln TradeStation Europe B.V. (\"TradeStation Europe\"), der in Amsterdam ansässige Broker für aktive …",
+  "url": "https://www.presseportal.de/pm/133996/6406682",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6406593",
+  "art": "presse",
+  "datum": "2026-12-09",
+  "titel": "Güntzler: Aktienverlustverrechnungskreis abschaffen",
+  "text": "BVerfG kippt Beschränkung für Verrechnung von Verlusten aus Aktien Gestern hat das BVerfG seinen Beschluss vom 17. November 2026 veröffentlicht, in dem es den Verlustverrechnungskreis für …",
+  "url": "https://www.presseportal.de/pm/7846/6406593",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6406555",
+  "art": "presse",
+  "datum": "2026-12-09",
+  "titel": "Wegfall der Krypto-Haltefrist? Rund 60% der Deutschen würden anders investieren",
+  "text": "Repräsentative Umfrage von BISON zeigt: - Steuern lenken Geldanlage - 72 Prozent der Deutschen entscheiden mit Blick aufs Finanzamt - Rund 60% der Befragten würde bei Wegfall der Krypto-Haltefrist …",
+  "url": "https://www.presseportal.de/pm/80210/6406555",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6406478",
+  "art": "presse",
+  "datum": "2026-12-09",
+  "titel": "Aktuelles Stimmungsbarometer von VR Smart Finanz und CFIN / Kleinunternehmen im Spannungsfeld zwischen Optimismus und schwindenden finanziellen Reserven",
+  "text": "Die Stimmung unter Deutschlands Kleinunternehmen hat sich nach dem Tiefpunkt im Frühjahr 2026 deutlich verbessert. Gleichzeitig erreichen Liquiditätsengpässe einen Höchststand und notwendige …",
+  "url": "https://www.presseportal.de/pm/170303/6406478",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6406108",
@@ -50,39 +79,12 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6405863",
-  "art": "presse",
-  "datum": "2026-12-08",
-  "titel": "Bertelsmann schließt Boost+-Strategie mit Investitionen von über 10 Mrd. Euro ab",
-  "text": "- Allein 2026 rund 3 Mrd. Euro investiert - Umsatzwachstum der Boost-Geschäfte 2026 bei 8 Prozent - Strategische Meilensteine in allen Wachstumsprioritäten - von RTL/Sky und BMG/Concord bis zum Ausbau …",
-  "url": "https://www.presseportal.de/pm/7842/6405863",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6405747",
-  "art": "presse",
-  "datum": "2026-12-08",
-  "titel": "Fondspolicen: Vermittler stellen hohe Anforderungen an Investmentangebot und Expertise der Versicherer / Umfrage von Liechtenstein Life",
-  "text": "- 93,8 % der Befragten bewerten die Qualität der angebotenen Fonds und Anlagestrategien als wichtig oder sehr wichtig. - Rund neun von zehn Vermittlern legen Wert auf ein breites, flexibel …",
-  "url": "https://www.presseportal.de/pm/163540/6405747",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6404880",
   "art": "presse",
   "datum": "2026-12-07",
   "titel": "XTB-Studie: Deutsche haben erstmals drei Billionen Euro bei Banken angelegt - aber über eine Billion Euro wird überhaupt nicht verzinst",
   "text": "- Studie von XTB mit Unterstützung von Barkow Consulting zu Bankeinlagen deutscher Privatanleger offenbart durchschnittliche Verzinsung von nur 0,89 Prozent. - Nur noch 23,4 Prozent der neuen …",
   "url": "https://www.presseportal.de/pm/172482/6404880",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6404940",
-  "art": "presse",
-  "datum": "2026-12-07",
-  "titel": "DEG finanziert energieeffizientes Rechenzentrum in Usbekistan",
-  "text": "DEG - Deutsche Investitions- und Entwicklungsgesellschaft: Köln (ots) - - Langfristiges Darlehen über 25,5 Mio. US-Dollar für DataVolt - Förderung digitaler Infrastruktur in Taschkent - Erster …",
-  "url": "https://www.presseportal.de/pm/6681/6404940",
   "quelle": "presseportal.de"
  },
  {
@@ -143,32 +145,55 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "art": "lage",
   "firma": "EY",
-  "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 63, Deloitte 13 folgen dahinter."
+  "titel": "EY sucht gerade am meisten: 66 offene Stellen",
+  "text": "PwC 62, Deloitte 13 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 77 · Wirtschaftsprüfung 38 · Steuern 36 · Banking 14 · Controlling & Finance 8"
+  "text": "Beratung 76 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 13 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 82 · Frankfurt 80 · Düsseldorf 80 · Berlin 74 · Hamburg 61 · Stuttgart 50"
+  "text": "München 84 · Düsseldorf 82 · Frankfurt 80 · Berlin 74 · Hamburg 62 · Stuttgart 50"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "art": "lage",
-  "titel": "105 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 373 Stellen in der App."
+  "titel": "103 Praktika und 69 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 374 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-08",
+  "datum": "2026-12-08",
+  "art": "neu",
+  "titel": "31 neue Stellen heute",
+  "text": "PwC (8), Deloitte (8), PricewaterhouseCoopers GmbH WPG (5), LBBW (2), Bosch (2), Scalable Capital (1)"
+ },
+ {
+  "id": "neu-2026-12-08-PwC",
+  "datum": "2026-12-08",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 8 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum GenAI Business Development (w/m/d) · Praktikum Innovationsprojekte (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-08-Deloitte",
+  "datum": "2026-12-08",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 8 neue Stellen ausgeschrieben",
+  "text": "Praktikant Steuerberatung - Tax (m/w/d) · Werkstudent / Praktikant Regulatory & Compliance (m/w/d) · Praktikant / Werkstudent IT-Audit - Financial Services (m/w/d)"
  },
  {
   "id": "neu-2026-12-08-BCG",
@@ -299,28 +324,5 @@
   "firma": "PwC",
   "titel": "PwC hat 4 neue Stellen ausgeschrieben",
   "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Risk & Regulation Banken (w/m/d)"
- },
- {
-  "id": "neu-2026-12-01",
-  "datum": "2026-12-01",
-  "art": "neu",
-  "titel": "20 neue Stellen heute",
-  "text": "PwC (9), Deloitte (5), Scalable Capital (1), Bosch (1), BMW AG (1), Commerzbank AG (1)"
- },
- {
-  "id": "neu-2026-12-01-PwC",
-  "datum": "2026-12-01",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum GenAI Business Development (w/m/d)"
- },
- {
-  "id": "neu-2026-12-01-Deloitte",
-  "datum": "2026-12-01",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Transfer Pricing (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
  }
 ]
