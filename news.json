@@ -1,10 +1,36 @@
 [
  {
-  "id": "neu-2026-12-09",
-  "datum": "2026-12-09",
+  "id": "neu-2026-12-10",
+  "datum": "2026-12-10",
   "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (2), Mercedes-Benz Group AG (1), DTD Dental Team Deutschland GmbH (1), plusserver GmbH (1), Celonis (1), Banxware (1)"
+  "titel": "16 neue Stellen heute",
+  "text": "Deloitte (5), Bosch (2), Mercedes-Benz Group AG (2), PwC (2), Strategy& (1), DIS AG Stuttgart (1)"
+ },
+ {
+  "id": "neu-2026-12-10-Deloitte",
+  "datum": "2026-12-10",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant M&A - Transaction Diligence (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent IT Risikomanagement / Financial Services (m/w/d)"
+ },
+ {
+  "id": "presse-6407447",
+  "art": "presse",
+  "datum": "2026-12-10",
+  "titel": "Digitaler Euro: Politische Einigung steht / eine erfolgreiche Umsetzung braucht nun zielführende Rahmenbedingungen",
+  "text": "Gesetzgeber und Europäische Zentralbank (EZB) möchten mit dem digitalen Euro ein neues Verfahren zum Bezahlen im Einzelhandel etablieren. Banken und Sparkassen sollen den digitalen Euro in einigen …",
+  "url": "https://www.presseportal.de/pm/113844/6407447",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6407179",
+  "art": "presse",
+  "datum": "2026-12-10",
+  "titel": "UmweltBank erwartet nach erfolgreicher Transformation deutlich reduzierte aufsichtliche Kapitalanforderungen; Geschärfte Strategie legt den Fokus weiterhin auf nachhaltiges Wachstum",
+  "text": "- UmweltBank setzt mit geschärfter Strategie den eingeschlagenen Wachstumskurs fort und will das Ertragspotenzial in den Folgejahren konsequent realisieren - Kreditneugeschäft soll bei klaren risiko …",
+  "url": "https://www.presseportal.de/pm/16424/6407179",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6406989",
@@ -40,15 +66,6 @@
   "titel": "Wegfall der Krypto-Haltefrist? Rund 60% der Deutschen würden anders investieren",
   "text": "Repräsentative Umfrage von BISON zeigt: - Steuern lenken Geldanlage - 72 Prozent der Deutschen entscheiden mit Blick aufs Finanzamt - Rund 60% der Befragten würde bei Wegfall der Krypto-Haltefrist …",
   "url": "https://www.presseportal.de/pm/80210/6406555",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6406478",
-  "art": "presse",
-  "datum": "2026-12-09",
-  "titel": "Aktuelles Stimmungsbarometer von VR Smart Finanz und CFIN / Kleinunternehmen im Spannungsfeld zwischen Optimismus und schwindenden finanziellen Reserven",
-  "text": "Die Stimmung unter Deutschlands Kleinunternehmen hat sich nach dem Tiefpunkt im Frühjahr 2026 deutlich verbessert. Gleichzeitig erreichen Liquiditätsengpässe einen Höchststand und notwendige …",
-  "url": "https://www.presseportal.de/pm/170303/6406478",
   "quelle": "presseportal.de"
  },
  {
@@ -106,15 +123,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6402741",
-  "art": "presse",
-  "datum": "2026-12-03",
-  "titel": "Studie zum Auslandszahlungsverkehr: Unternehmen erwarten von ihrer Hausbank Sicherheit und Tempo gleichzeitig / Firmenkunden sind bereit, für bessere Leistungen mehr zu bezahlen",
-  "text": "Unternehmen mit Zahlungsströmen außerhalb des Euroraums wickeln diese meist über ihre Hausbank ab. 76 Prozent setzen in Sachen Auslandszahlungsverkehr auf ihr Stamminstitut. Doch die Konkurrenz holt …",
-  "url": "https://www.presseportal.de/pm/104351/6402741",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6401960",
   "art": "presse",
   "datum": "2026-12-02",
@@ -145,32 +153,39 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-09",
+  "datum": "2026-12-10",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 66 offene Stellen",
-  "text": "PwC 62, Deloitte 13 folgen dahinter."
+  "text": "PwC 60, Deloitte 11 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-09",
+  "datum": "2026-12-10",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 76 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 13 · Controlling & Finance 8"
+  "text": "Beratung 74 · Steuern 38 · Wirtschaftsprüfung 36 · Banking 13 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-09",
+  "datum": "2026-12-10",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 84 · Düsseldorf 82 · Frankfurt 80 · Berlin 74 · Hamburg 62 · Stuttgart 50"
+  "text": "Düsseldorf 80 · München 79 · Frankfurt 77 · Berlin 71 · Hamburg 59 · Stuttgart 46"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-09",
+  "datum": "2026-12-10",
   "art": "lage",
-  "titel": "103 Praktika und 69 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 374 Stellen in der App."
+  "titel": "103 Praktika und 66 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 370 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-09",
+  "datum": "2026-12-09",
+  "art": "neu",
+  "titel": "8 neue Stellen heute",
+  "text": "PwC (2), Mercedes-Benz Group AG (1), DTD Dental Team Deutschland GmbH (1), plusserver GmbH (1), Celonis (1), Banxware (1)"
  },
  {
   "id": "neu-2026-12-08",
@@ -316,13 +331,5 @@
   "firma": "BCG",
   "titel": "BCG hat 5 neue Stellen ausgeschrieben",
   "text": "Working Student—Reception (all genders) · Working Student — Controlling (all genders) · Working Student - Strategic Alliances"
- },
- {
-  "id": "neu-2026-12-02-PwC",
-  "datum": "2026-12-02",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Risk & Regulation Banken (w/m/d)"
  }
 ]
