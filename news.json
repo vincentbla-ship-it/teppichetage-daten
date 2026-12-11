@@ -1,18 +1,26 @@
 [
  {
-  "id": "neu-2026-12-10",
-  "datum": "2026-12-10",
+  "id": "neu-2026-12-11",
+  "datum": "2026-12-11",
   "art": "neu",
   "titel": "16 neue Stellen heute",
-  "text": "Deloitte (5), Bosch (2), Mercedes-Benz Group AG (2), PwC (2), Strategy& (1), DIS AG Stuttgart (1)"
+  "text": "Deloitte (7), PwC (3), Raisin (1), Roland Berger (1), Scalable Capital (1), Bosch (1)"
  },
  {
-  "id": "neu-2026-12-10-Deloitte",
-  "datum": "2026-12-10",
+  "id": "neu-2026-12-11-Deloitte",
+  "datum": "2026-12-11",
   "art": "neu",
   "firma": "Deloitte",
-  "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikant M&A - Transaction Diligence (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent IT Risikomanagement / Financial Services (m/w/d)"
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent MINT - Tax (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
+ },
+ {
+  "id": "neu-2026-12-11-PwC",
+  "datum": "2026-12-11",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikum GenAI Business Development (w/m/d) · Praktikum energiewirtschaftliche Prüfung und Beratung (w/m/d) · Praktikum / Werkstudent Public Sector Consulting (w/m/d)"
  },
  {
   "id": "presse-6407447",
@@ -57,15 +65,6 @@
   "titel": "Güntzler: Aktienverlustverrechnungskreis abschaffen",
   "text": "BVerfG kippt Beschränkung für Verrechnung von Verlusten aus Aktien Gestern hat das BVerfG seinen Beschluss vom 17. November 2026 veröffentlicht, in dem es den Verlustverrechnungskreis für …",
   "url": "https://www.presseportal.de/pm/7846/6406593",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6406555",
-  "art": "presse",
-  "datum": "2026-12-09",
-  "titel": "Wegfall der Krypto-Haltefrist? Rund 60% der Deutschen würden anders investieren",
-  "text": "Repräsentative Umfrage von BISON zeigt: - Steuern lenken Geldanlage - 72 Prozent der Deutschen entscheiden mit Blick aufs Finanzamt - Rund 60% der Befragten würde bei Wegfall der Krypto-Haltefrist …",
-  "url": "https://www.presseportal.de/pm/80210/6406555",
   "quelle": "presseportal.de"
  },
  {
@@ -153,32 +152,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-10",
+  "datum": "2026-12-11",
   "art": "lage",
   "firma": "EY",
-  "titel": "EY sucht gerade am meisten: 66 offene Stellen",
-  "text": "PwC 60, Deloitte 11 folgen dahinter."
+  "titel": "EY sucht gerade am meisten: 65 offene Stellen",
+  "text": "PwC 56, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-10",
+  "datum": "2026-12-11",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 74 · Steuern 38 · Wirtschaftsprüfung 36 · Banking 13 · Controlling & Finance 8"
+  "text": "Beratung 72 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 11 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-10",
+  "datum": "2026-12-11",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Düsseldorf 80 · München 79 · Frankfurt 77 · Berlin 71 · Hamburg 59 · Stuttgart 46"
+  "text": "München 78 · Düsseldorf 76 · Frankfurt 73 · Berlin 68 · Hamburg 54 · Stuttgart 47"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-10",
+  "datum": "2026-12-11",
   "art": "lage",
-  "titel": "103 Praktika und 66 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 370 Stellen in der App."
+  "titel": "101 Praktika und 65 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 367 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-10",
+  "datum": "2026-12-10",
+  "art": "neu",
+  "titel": "16 neue Stellen heute",
+  "text": "Deloitte (5), Bosch (2), Mercedes-Benz Group AG (2), PwC (2), Strategy& (1), DIS AG Stuttgart (1)"
+ },
+ {
+  "id": "neu-2026-12-10-Deloitte",
+  "datum": "2026-12-10",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant M&A - Transaction Diligence (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent IT Risikomanagement / Financial Services (m/w/d)"
  },
  {
   "id": "neu-2026-12-09",
@@ -315,21 +329,5 @@
   "art": "neu",
   "titel": "22 neue Stellen heute",
   "text": "Deloitte (7), BCG (5), PwC (4), Mercedes-Benz Group AG (2), LBBW (1), Deutsche Bundesbank (1)"
- },
- {
-  "id": "neu-2026-12-02-Deloitte",
-  "datum": "2026-12-02",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant Talent Acquisition (m/w/d) · Praktikant M&A / Debt Advisory (m/w/d) · Praktikant Investment Management Advisory (m/w/d)"
- },
- {
-  "id": "neu-2026-12-02-BCG",
-  "datum": "2026-12-02",
-  "art": "neu",
-  "firma": "BCG",
-  "titel": "BCG hat 5 neue Stellen ausgeschrieben",
-  "text": "Working Student—Reception (all genders) · Working Student — Controlling (all genders) · Working Student - Strategic Alliances"
  }
 ]
