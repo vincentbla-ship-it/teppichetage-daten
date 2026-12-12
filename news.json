@@ -1,26 +1,18 @@
 [
  {
-  "id": "neu-2026-12-11",
-  "datum": "2026-12-11",
+  "id": "neu-2026-12-12",
+  "datum": "2026-12-12",
   "art": "neu",
-  "titel": "16 neue Stellen heute",
-  "text": "Deloitte (7), PwC (3), Raisin (1), Roland Berger (1), Scalable Capital (1), Bosch (1)"
+  "titel": "6 neue Stellen heute",
+  "text": "PwC (6)"
  },
  {
-  "id": "neu-2026-12-11-Deloitte",
-  "datum": "2026-12-11",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent MINT - Tax (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
- },
- {
-  "id": "neu-2026-12-11-PwC",
-  "datum": "2026-12-11",
+  "id": "neu-2026-12-12-PwC",
+  "datum": "2026-12-12",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikum GenAI Business Development (w/m/d) · Praktikum energiewirtschaftliche Prüfung und Beratung (w/m/d) · Praktikum / Werkstudent Public Sector Consulting (w/m/d)"
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
  },
  {
   "id": "presse-6407447",
@@ -152,32 +144,55 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-11",
+  "datum": "2026-12-12",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 56, Deloitte 12 folgen dahinter."
+  "text": "PwC 60, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-11",
+  "datum": "2026-12-12",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 11 · Controlling & Finance 8"
+  "text": "Beratung 74 · Steuern 38 · Wirtschaftsprüfung 38 · Banking 11 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-11",
+  "datum": "2026-12-12",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 78 · Düsseldorf 76 · Frankfurt 73 · Berlin 68 · Hamburg 54 · Stuttgart 47"
+  "text": "München 81 · Düsseldorf 78 · Frankfurt 76 · Berlin 70 · Hamburg 58 · Stuttgart 48"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-11",
+  "datum": "2026-12-12",
   "art": "lage",
-  "titel": "101 Praktika und 65 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 367 Stellen in der App."
+  "titel": "102 Praktika und 67 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 368 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-11",
+  "datum": "2026-12-11",
+  "art": "neu",
+  "titel": "16 neue Stellen heute",
+  "text": "Deloitte (7), PwC (3), Raisin (1), Roland Berger (1), Scalable Capital (1), Bosch (1)"
+ },
+ {
+  "id": "neu-2026-12-11-Deloitte",
+  "datum": "2026-12-11",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent MINT - Tax (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
+ },
+ {
+  "id": "neu-2026-12-11-PwC",
+  "datum": "2026-12-11",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikum GenAI Business Development (w/m/d) · Praktikum energiewirtschaftliche Prüfung und Beratung (w/m/d) · Praktikum / Werkstudent Public Sector Consulting (w/m/d)"
  },
  {
   "id": "neu-2026-12-10",
@@ -307,27 +322,5 @@
   "firma": "Deloitte",
   "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
   "text": "Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d) · Praktikant/ Werkstudent Internationale Mitarbeiterentsendung - Tax (m/w/d) · Praktikant / Werkstudent Audit - Center of Competence Data Analytics (m/w/d)"
- },
- {
-  "id": "neu-2026-12-03",
-  "datum": "2026-12-03",
-  "art": "neu",
-  "titel": "23 neue Stellen heute",
-  "text": "PwC (9), Lidl Dienstleistung GmbH & Co. KG (7), Scalable Capital (2), BMW AG (1), ECOVIS Bayla Union GmbH (1), Ecovis Deutschland (1)"
- },
- {
-  "id": "neu-2026-12-03-PwC",
-  "datum": "2026-12-03",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
-  "text": "Praktikum / Werkstudent Steuerberatung Öffentlicher Sektor (w/m/d) · Praktikum Mergers & Acquisitions Energy (w/m/d) · Praktikant:in / Werkstudent:in Risikomanagement (w/m/d)"
- },
- {
-  "id": "neu-2026-12-02",
-  "datum": "2026-12-02",
-  "art": "neu",
-  "titel": "22 neue Stellen heute",
-  "text": "Deloitte (7), BCG (5), PwC (4), Mercedes-Benz Group AG (2), LBBW (1), Deutsche Bundesbank (1)"
  }
 ]
