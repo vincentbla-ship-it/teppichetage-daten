@@ -1,18 +1,10 @@
 [
  {
-  "id": "neu-2026-12-12",
-  "datum": "2026-12-12",
+  "id": "neu-2026-12-13",
+  "datum": "2026-12-13",
   "art": "neu",
   "titel": "6 neue Stellen heute",
-  "text": "PwC (6)"
- },
- {
-  "id": "neu-2026-12-12-PwC",
-  "datum": "2026-12-12",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+  "text": "Deloitte (2), Jungheinrich Moosburg AG & Co. KG (1), Eberspächer Gruppe GmbH & Co. KG (1), BCG (1), PwC (1)"
  },
  {
   "id": "presse-6407447",
@@ -144,32 +136,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-12",
+  "datum": "2026-12-13",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 60, Deloitte 12 folgen dahinter."
+  "text": "PwC 57, Scalable Capital 9 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-12",
+  "datum": "2026-12-13",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 74 · Steuern 38 · Wirtschaftsprüfung 38 · Banking 11 · Controlling & Finance 8"
+  "text": "Beratung 72 · Steuern 38 · Wirtschaftsprüfung 34 · Banking 11 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-12",
+  "datum": "2026-12-13",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 81 · Düsseldorf 78 · Frankfurt 76 · Berlin 70 · Hamburg 58 · Stuttgart 48"
+  "text": "München 74 · Düsseldorf 72 · Frankfurt 69 · Berlin 63 · Hamburg 51 · Stuttgart 42"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-12",
+  "datum": "2026-12-13",
   "art": "lage",
-  "titel": "102 Praktika und 67 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 368 Stellen in der App."
+  "titel": "100 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 361 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-12",
+  "datum": "2026-12-12",
+  "art": "neu",
+  "titel": "6 neue Stellen heute",
+  "text": "PwC (6)"
+ },
+ {
+  "id": "neu-2026-12-12-PwC",
+  "datum": "2026-12-12",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
  },
  {
   "id": "neu-2026-12-11",
@@ -306,21 +313,5 @@
   "art": "neu",
   "titel": "22 neue Stellen heute",
   "text": "PwC (10), Deloitte (6), BCG (2), Trade Republic (1), Bosch (1), Schleich GmbH (1)"
- },
- {
-  "id": "neu-2026-12-04-PwC",
-  "datum": "2026-12-04",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 10 neue Stellen ausgeschrieben",
-  "text": "Praktikum Performance & Restructuring (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
- },
- {
-  "id": "neu-2026-12-04-Deloitte",
-  "datum": "2026-12-04",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d) · Praktikant/ Werkstudent Internationale Mitarbeiterentsendung - Tax (m/w/d) · Praktikant / Werkstudent Audit - Center of Competence Data Analytics (m/w/d)"
  }
 ]
