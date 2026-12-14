@@ -1,10 +1,36 @@
 [
  {
-  "id": "neu-2026-12-13",
-  "datum": "2026-12-13",
+  "id": "neu-2026-12-14",
+  "datum": "2026-12-14",
   "art": "neu",
-  "titel": "6 neue Stellen heute",
-  "text": "Deloitte (2), Jungheinrich Moosburg AG & Co. KG (1), Eberspächer Gruppe GmbH & Co. KG (1), BCG (1), PwC (1)"
+  "titel": "11 neue Stellen heute",
+  "text": "PwC (4), Deloitte (2), Forvis Mazars (1), Bosch (1), Robert Bosch GmbH (1), Berylls (1)"
+ },
+ {
+  "id": "neu-2026-12-14-PwC",
+  "datum": "2026-12-14",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
+ },
+ {
+  "id": "presse-6409453",
+  "art": "presse",
+  "datum": "2026-12-14",
+  "titel": "Deutsche Kreditwirtschaft: Mindestreserve darf nicht zum Instrument der Ergebnissteuerung von Notenbanken werden",
+  "text": "Anlässlich der anhaltenden Diskussion um die Mindestreserve und im Vorfeld der nächsten Sitzung des EZB-Rats warnt die Deutsche Kreditwirtschaft (DK) erneut vor einer Erhöhung des unverzinsten …",
+  "url": "https://www.presseportal.de/pm/113844/6409453",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6409589",
+  "art": "presse",
+  "datum": "2026-12-14",
+  "titel": "KfW IPEX-Bank finanziert batterieelektrische Züge für Weser-Leine-Netz in Niedersachsen",
+  "text": "- KfW IPEX-Bank stellt der Landesnahverkehrsgesellschaft Niedersachsen mbH (LNVG) ein Darlehen über rund 141 Mio. EUR für bis zu 21 neue batterieelektrische Triebwagen bereit. - Projekt stärkt die …",
+  "url": "https://www.presseportal.de/pm/69662/6409589",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6407447",
@@ -31,24 +57,6 @@
   "titel": "Alternative Funds lanciert den Stability Arbitrage Fund mit komplementären Anlagestrategien",
   "text": "Der niederländische Fondsmanager Alternative Funds B.V. hat den Stability Arbitrage Fund zum 1. Dezember 2026 zur Zeichnung geöffnet. Mit der Einführung dieses Fonds bietet der Fondsmanager Anlegern …",
   "url": "https://www.presseportal.de/pm/184114/6406989",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6406682",
-  "art": "presse",
-  "datum": "2026-12-09",
-  "titel": "TradeStation Europe öffnet mit der Ausweitung der US-Börsenzeiten den gesamten europäischen Handelstag für US-Aktien",
-  "text": "Europäische Kunden können zugelassene US-Aktien an fünf Tagen pro Woche 23 Stunden täglich handeln TradeStation Europe B.V. (\"TradeStation Europe\"), der in Amsterdam ansässige Broker für aktive …",
-  "url": "https://www.presseportal.de/pm/133996/6406682",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6406593",
-  "art": "presse",
-  "datum": "2026-12-09",
-  "titel": "Güntzler: Aktienverlustverrechnungskreis abschaffen",
-  "text": "BVerfG kippt Beschränkung für Verrechnung von Verlusten aus Aktien Gestern hat das BVerfG seinen Beschluss vom 17. November 2026 veröffentlicht, in dem es den Verlustverrechnungskreis für …",
-  "url": "https://www.presseportal.de/pm/7846/6406593",
   "quelle": "presseportal.de"
  },
  {
@@ -136,32 +144,39 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-13",
+  "datum": "2026-12-14",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 57, Scalable Capital 9 folgen dahinter."
+  "text": "PwC 58, Strategy& 9 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-13",
+  "datum": "2026-12-14",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Steuern 38 · Wirtschaftsprüfung 34 · Banking 11 · Controlling & Finance 7"
+  "text": "Beratung 74 · Steuern 37 · Wirtschaftsprüfung 33 · Banking 11 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-13",
+  "datum": "2026-12-14",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 74 · Düsseldorf 72 · Frankfurt 69 · Berlin 63 · Hamburg 51 · Stuttgart 42"
+  "text": "München 75 · Düsseldorf 73 · Frankfurt 70 · Berlin 66 · Hamburg 52 · Stuttgart 45"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-13",
+  "datum": "2026-12-14",
   "art": "lage",
-  "titel": "100 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 361 Stellen in der App."
+  "titel": "99 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 355 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-13",
+  "datum": "2026-12-13",
+  "art": "neu",
+  "titel": "6 neue Stellen heute",
+  "text": "Deloitte (2), Jungheinrich Moosburg AG & Co. KG (1), Eberspächer Gruppe GmbH & Co. KG (1), BCG (1), PwC (1)"
  },
  {
   "id": "neu-2026-12-12",
@@ -306,12 +321,5 @@
   "firma": "PwC",
   "titel": "PwC hat 7 neue Stellen ausgeschrieben",
   "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
- },
- {
-  "id": "neu-2026-12-04",
-  "datum": "2026-12-04",
-  "art": "neu",
-  "titel": "22 neue Stellen heute",
-  "text": "PwC (10), Deloitte (6), BCG (2), Trade Republic (1), Bosch (1), Schleich GmbH (1)"
  }
 ]
