@@ -3,8 +3,16 @@
   "id": "neu-2026-12-16",
   "datum": "2026-12-16",
   "art": "neu",
-  "titel": "29 neue Stellen heute",
-  "text": "Deloitte (7), PwC (6), DIS AG Germany (3), Bosch (2), CHECK24 Services Personal GmbH (2), Mercedes-Benz Group AG (2)"
+  "titel": "31 neue Stellen heute",
+  "text": "PwC (7), Deloitte (7), DIS AG Germany (3), Bosch (2), CHECK24 Services Personal GmbH (2), Mercedes-Benz Group AG (2)"
+ },
+ {
+  "id": "neu-2026-12-16-PwC",
+  "datum": "2026-12-16",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
  },
  {
   "id": "neu-2026-12-16-Deloitte",
@@ -13,14 +21,6 @@
   "firma": "Deloitte",
   "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
   "text": "Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d)"
- },
- {
-  "id": "neu-2026-12-16-PwC",
-  "datum": "2026-12-16",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
  },
  {
   "id": "presse-6410403",
@@ -121,28 +121,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 56, Deloitte 10 folgen dahinter."
+  "text": "PwC 55, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-16",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 73 · Steuern 35 · Wirtschaftsprüfung 34 · Banking 11 · Controlling & Finance 8"
+  "text": "Beratung 72 · Steuern 35 · Wirtschaftsprüfung 33 · Banking 11 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-16",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 74 · Düsseldorf 72 · Frankfurt 71 · Berlin 67 · Hamburg 53 · Stuttgart 44"
+  "text": "München 73 · Düsseldorf 71 · Frankfurt 69 · Berlin 65 · Hamburg 50 · Stuttgart 43"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-16",
   "art": "lage",
-  "titel": "100 Praktika und 61 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 357 Stellen in der App."
+  "titel": "99 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 354 Stellen in der App."
  },
  {
   "id": "neu-2026-12-14",
