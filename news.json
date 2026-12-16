@@ -3,24 +3,24 @@
   "id": "neu-2026-12-16",
   "datum": "2026-12-16",
   "art": "neu",
-  "titel": "18 neue Stellen heute",
-  "text": "Deloitte (6), DIS AG Germany (3), PwC (3), Mercedes-Benz Group AG (2), Sparkassen Personalberatung GmbH (1), Robert Bosch GmbH (1)"
+  "titel": "29 neue Stellen heute",
+  "text": "Deloitte (7), PwC (6), DIS AG Germany (3), Bosch (2), CHECK24 Services Personal GmbH (2), Mercedes-Benz Group AG (2)"
  },
  {
   "id": "neu-2026-12-16-Deloitte",
   "datum": "2026-12-16",
   "art": "neu",
   "firma": "Deloitte",
-  "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d) · Praktikant M&A / Post-merger Integration / Carve-out / ODD (m/w/d) · Praktikant / Werkstudent Financial Services (m/w/d)"
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d)"
  },
  {
   "id": "neu-2026-12-16-PwC",
   "datum": "2026-12-16",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikum Proposals & Bid Management (w/m/d) · Praktikum Accounting- und Kapitalmarktberatung (w/m/d)"
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
  },
  {
   "id": "presse-6410403",
@@ -51,15 +51,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6409589",
-  "art": "presse",
-  "datum": "2026-12-14",
-  "titel": "KfW IPEX-Bank finanziert batterieelektrische Züge für Weser-Leine-Netz in Niedersachsen",
-  "text": "- KfW IPEX-Bank stellt der Landesnahverkehrsgesellschaft Niedersachsen mbH (LNVG) ein Darlehen über rund 141 Mio. EUR für bis zu 21 neue batterieelektrische Triebwagen bereit. - Projekt stärkt die …",
-  "url": "https://www.presseportal.de/pm/69662/6409589",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6407447",
   "art": "presse",
   "datum": "2026-12-10",
@@ -75,15 +66,6 @@
   "titel": "UmweltBank erwartet nach erfolgreicher Transformation deutlich reduzierte aufsichtliche Kapitalanforderungen; Geschärfte Strategie legt den Fokus weiterhin auf nachhaltiges Wachstum",
   "text": "- UmweltBank setzt mit geschärfter Strategie den eingeschlagenen Wachstumskurs fort und will das Ertragspotenzial in den Folgejahren konsequent realisieren - Kreditneugeschäft soll bei klaren risiko …",
   "url": "https://www.presseportal.de/pm/16424/6407179",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6406108",
-  "art": "presse",
-  "datum": "2026-12-08",
-  "titel": "KI und Demografie verschärfen Fachkräftemangel im deutschen Bankensektor",
-  "text": "Der deutsche Bankensektor steht vor einem tiefgreifenden Wandel seiner Beschäftigungsstruktur. Während die Zahl der Beschäftigten seit Jahren zurückgeht, verlagert sich der Bedarf an Arbeitskräften …",
-  "url": "https://www.presseportal.de/pm/119614/6406108",
   "quelle": "presseportal.de"
  },
  {
@@ -139,28 +121,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 56, Deloitte 12 folgen dahinter."
+  "text": "PwC 56, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-16",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Steuern 37 · Wirtschaftsprüfung 35 · Banking 12 · Controlling & Finance 7"
+  "text": "Beratung 73 · Steuern 35 · Wirtschaftsprüfung 34 · Banking 11 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-16",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 74 · Düsseldorf 74 · Frankfurt 72 · Berlin 68 · Hamburg 53 · Stuttgart 46"
+  "text": "München 74 · Düsseldorf 72 · Frankfurt 71 · Berlin 67 · Hamburg 53 · Stuttgart 44"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-16",
   "art": "lage",
-  "titel": "99 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 358 Stellen in der App."
+  "titel": "100 Praktika und 61 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 357 Stellen in der App."
  },
  {
   "id": "neu-2026-12-14",
