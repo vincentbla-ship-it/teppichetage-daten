@@ -1,18 +1,45 @@
 [
  {
-  "id": "neu-2026-12-14",
-  "datum": "2026-12-14",
+  "id": "neu-2026-12-16",
+  "datum": "2026-12-16",
   "art": "neu",
-  "titel": "11 neue Stellen heute",
-  "text": "PwC (4), Deloitte (2), Forvis Mazars (1), Bosch (1), Robert Bosch GmbH (1), Berylls (1)"
+  "titel": "18 neue Stellen heute",
+  "text": "Deloitte (6), DIS AG Germany (3), PwC (3), Mercedes-Benz Group AG (2), Sparkassen Personalberatung GmbH (1), Robert Bosch GmbH (1)"
  },
  {
-  "id": "neu-2026-12-14-PwC",
-  "datum": "2026-12-14",
+  "id": "neu-2026-12-16-Deloitte",
+  "datum": "2026-12-16",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d) · Praktikant M&A / Post-merger Integration / Carve-out / ODD (m/w/d) · Praktikant / Werkstudent Financial Services (m/w/d)"
+ },
+ {
+  "id": "neu-2026-12-16-PwC",
+  "datum": "2026-12-16",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikum Proposals & Bid Management (w/m/d) · Praktikum Accounting- und Kapitalmarktberatung (w/m/d)"
+ },
+ {
+  "id": "presse-6410403",
+  "art": "presse",
+  "datum": "2026-12-15",
+  "titel": "Dritte KfW-Kapitalmarktkonferenz in Zusammenarbeit mit der Deutschen Bank: Teilnehmende Investoren mit global investiertem Kapital von mehr als 16 Billionen Euro",
+  "text": "- Austausch von fast 50 institutionellen Investoren aus elf Ländern mit Industrie, Finanzwirtschaft und Politik - großes Interesse aus Nordamerika - Schirmherrschaft des Bundesministeriums für …",
+  "url": "https://www.presseportal.de/pm/41193/6410403",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6410713",
+  "art": "presse",
+  "datum": "2026-12-15",
+  "titel": "Immobilienbranche unter Kostendruck: Kapital wandert in Rechenzentren und Wohnimmobilien",
+  "text": "- Kosten bestimmen die Strategie: 69 Prozent der Befragten zählen anhaltenden Kostendruck und Inflation zu den wichtigsten Einflussfaktoren. Nur ein Viertel sieht die eigene Organisation vollständig …",
+  "url": "https://www.presseportal.de/pm/32053/6410713",
+  "quelle": "presseportal.de",
+  "firma": "Roland Berger"
  },
  {
   "id": "presse-6409453",
@@ -51,15 +78,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6406989",
-  "art": "presse",
-  "datum": "2026-12-09",
-  "titel": "Alternative Funds lanciert den Stability Arbitrage Fund mit komplementären Anlagestrategien",
-  "text": "Der niederländische Fondsmanager Alternative Funds B.V. hat den Stability Arbitrage Fund zum 1. Dezember 2026 zur Zeichnung geöffnet. Mit der Einführung dieses Fonds bietet der Fondsmanager Anlegern …",
-  "url": "https://www.presseportal.de/pm/184114/6406989",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6406108",
   "art": "presse",
   "datum": "2026-12-08",
@@ -75,24 +93,6 @@
   "titel": "KfW plant 2027 Mittelaufnahme von 90 bis 95 Milliarden Euro",
   "text": "- Starkes Fördergeschäft sorgt weiterhin für hohen Mittelbedarf - Neue DLT-Anleihen geplant: Nächster Skalierungsschritt durch Fokus auf Liquidität - Weitere Investitionen in Verbriefungen zur …",
   "url": "https://www.presseportal.de/pm/41193/6406044",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6405833",
-  "art": "presse",
-  "datum": "2026-12-08",
-  "titel": "Haspa ernennt neuen Vorstandssprecher: Olaf Oesterhelweg übernimmt Staffelstab von Harald Vogelsang",
-  "text": "Die Vorstände der HASPA Finanzholding und der Hamburger Sparkasse haben Dr. Olaf Oesterhelweg mit Wirkung zum 1. Januar 2027 einstimmig zu ihrem neuen Sprecher bestimmt. Der langjährige …",
-  "url": "https://www.presseportal.de/pm/56912/6405833",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6404880",
-  "art": "presse",
-  "datum": "2026-12-07",
-  "titel": "XTB-Studie: Deutsche haben erstmals drei Billionen Euro bei Banken angelegt - aber über eine Billion Euro wird überhaupt nicht verzinst",
-  "text": "- Studie von XTB mit Unterstützung von Barkow Consulting zu Bankeinlagen deutscher Privatanleger offenbart durchschnittliche Verzinsung von nur 0,89 Prozent. - Nur noch 23,4 Prozent der neuen …",
-  "url": "https://www.presseportal.de/pm/172482/6404880",
   "quelle": "presseportal.de"
  },
  {
@@ -124,15 +124,6 @@
   "firma": "Deloitte"
  },
  {
-  "id": "presse-6401766",
-  "art": "presse",
-  "datum": "2026-12-01",
-  "titel": "Rund 65.000 neue Wohneinheiten / Befristete Effizienzhaus 55-Förderung von KfW und Bundesbauministerium endet erfolgreich",
-  "text": "- Rund 6 Milliarden Euro an zinsverbilligten KfW-Förderkrediten und Zuschüssen für private und gewerbliche Bauherren sowie Kommunen bereitgestellt - KfW-Inlandsvorständin Melanie Kehr: \"Wirksamer …",
-  "url": "https://www.presseportal.de/pm/41193/6401766",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6380060",
   "art": "presse",
   "datum": "2026-10-29",
@@ -144,32 +135,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-14",
+  "datum": "2026-12-16",
   "art": "lage",
   "firma": "EY",
-  "titel": "EY sucht gerade am meisten: 65 offene Stellen",
-  "text": "PwC 58, Strategy& 9 folgen dahinter."
+  "titel": "EY sucht gerade am meisten: 63 offene Stellen",
+  "text": "PwC 56, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-14",
+  "datum": "2026-12-16",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 74 · Steuern 37 · Wirtschaftsprüfung 33 · Banking 11 · Controlling & Finance 7"
+  "text": "Beratung 72 · Steuern 37 · Wirtschaftsprüfung 35 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-14",
+  "datum": "2026-12-16",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 75 · Düsseldorf 73 · Frankfurt 70 · Berlin 66 · Hamburg 52 · Stuttgart 45"
+  "text": "München 74 · Düsseldorf 74 · Frankfurt 72 · Berlin 68 · Hamburg 53 · Stuttgart 46"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-14",
+  "datum": "2026-12-16",
   "art": "lage",
-  "titel": "99 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 355 Stellen in der App."
+  "titel": "99 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 358 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-14",
+  "datum": "2026-12-14",
+  "art": "neu",
+  "titel": "11 neue Stellen heute",
+  "text": "PwC (4), Deloitte (2), Forvis Mazars (1), Bosch (1), Robert Bosch GmbH (1), Berylls (1)"
+ },
+ {
+  "id": "neu-2026-12-14-PwC",
+  "datum": "2026-12-14",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
  },
  {
   "id": "neu-2026-12-13",
@@ -306,20 +312,5 @@
   "firma": "PwC",
   "titel": "PwC hat 5 neue Stellen ausgeschrieben",
   "text": "Praktikum Mergers & Acquisitions Energy (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
- },
- {
-  "id": "neu-2026-12-05",
-  "datum": "2026-12-05",
-  "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (7), BCG (1)"
- },
- {
-  "id": "neu-2026-12-05-PwC",
-  "datum": "2026-12-05",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
  }
 ]
