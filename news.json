@@ -1,26 +1,27 @@
 [
  {
-  "id": "neu-2026-12-16",
-  "datum": "2026-12-16",
+  "id": "neu-2026-12-17",
+  "datum": "2026-12-17",
   "art": "neu",
-  "titel": "31 neue Stellen heute",
-  "text": "PwC (7), Deloitte (7), DIS AG Germany (3), Bosch (2), CHECK24 Services Personal GmbH (2), Mercedes-Benz Group AG (2)"
+  "titel": "7 neue Stellen heute",
+  "text": "PwC (5), Tchibo GmbH Abteilung HRO/HRO-P (2)"
  },
  {
-  "id": "neu-2026-12-16-PwC",
-  "datum": "2026-12-16",
+  "id": "neu-2026-12-17-PwC",
+  "datum": "2026-12-17",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d) · Praktikum / Werkstudent Transfer Pricing (w/m/d)"
  },
  {
-  "id": "neu-2026-12-16-Deloitte",
-  "datum": "2026-12-16",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d)"
+  "id": "presse-6412029",
+  "art": "presse",
+  "datum": "2026-12-17",
+  "titel": "KfW Research: Kommunen stecken viel Elan in Aufrechterhaltung kultureller Angebote",
+  "text": "- Trotz knapper Kassen schließen Kommunen bislang nur selten Kultureinrichtungen - Ausgaben für Kultursektor sind in den vergangenen Jahren gestiegen, preisbereinigt allerdings gesunken - Viele …",
+  "url": "https://www.presseportal.de/pm/41193/6412029",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6410403",
@@ -30,16 +31,6 @@
   "text": "- Austausch von fast 50 institutionellen Investoren aus elf Ländern mit Industrie, Finanzwirtschaft und Politik - großes Interesse aus Nordamerika - Schirmherrschaft des Bundesministeriums für …",
   "url": "https://www.presseportal.de/pm/41193/6410403",
   "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6410713",
-  "art": "presse",
-  "datum": "2026-12-15",
-  "titel": "Immobilienbranche unter Kostendruck: Kapital wandert in Rechenzentren und Wohnimmobilien",
-  "text": "- Kosten bestimmen die Strategie: 69 Prozent der Befragten zählen anhaltenden Kostendruck und Inflation zu den wichtigsten Einflussfaktoren. Nur ein Viertel sieht die eigene Organisation vollständig …",
-  "url": "https://www.presseportal.de/pm/32053/6410713",
-  "quelle": "presseportal.de",
-  "firma": "Roland Berger"
  },
  {
   "id": "presse-6409453",
@@ -87,15 +78,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6402849",
-  "art": "presse",
-  "datum": "2026-12-03",
-  "titel": "Mirko Sedlacek wird zum 1. Juli 2027 Mitglied des Vorstands der KfW",
-  "text": "- Dienstzeit von Finanz- und Personalvorstand Bernd Loewen endet am 30. Juni 2027 regulär nach 18 Jahren - Vertrag von Melanie Kehr wird zum 1. September 2027 um weitere fünf Jahre verlängert Der …",
-  "url": "https://www.presseportal.de/pm/41193/6402849",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6401960",
   "art": "presse",
   "datum": "2026-12-02",
@@ -117,7 +99,7 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-16",
+  "datum": "2026-12-17",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
@@ -125,24 +107,47 @@
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-16",
+  "datum": "2026-12-17",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Steuern 35 · Wirtschaftsprüfung 33 · Banking 11 · Controlling & Finance 8"
+  "text": "Beratung 71 · Steuern 37 · Wirtschaftsprüfung 33 · Banking 11 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-16",
+  "datum": "2026-12-17",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 73 · Düsseldorf 71 · Frankfurt 69 · Berlin 65 · Hamburg 50 · Stuttgart 43"
+  "text": "München 74 · Düsseldorf 70 · Frankfurt 68 · Berlin 65 · Hamburg 49 · Stuttgart 45"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-16",
+  "datum": "2026-12-17",
   "art": "lage",
   "titel": "99 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 354 Stellen in der App."
+  "text": "Insgesamt 355 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-16",
+  "datum": "2026-12-16",
+  "art": "neu",
+  "titel": "31 neue Stellen heute",
+  "text": "PwC (7), Deloitte (7), DIS AG Germany (3), Bosch (2), CHECK24 Services Personal GmbH (2), Mercedes-Benz Group AG (2)"
+ },
+ {
+  "id": "neu-2026-12-16-PwC",
+  "datum": "2026-12-16",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-16-Deloitte",
+  "datum": "2026-12-16",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d)"
  },
  {
   "id": "neu-2026-12-14",
@@ -271,28 +276,5 @@
   "firma": "PwC",
   "titel": "PwC hat 5 neue Stellen ausgeschrieben",
   "text": "Praktikum Value Analytics (w/m/d) · Praktikum Financial Due Diligence (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
- },
- {
-  "id": "neu-2026-12-07-Deloitte",
-  "datum": "2026-12-07",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Innovation & Technology - Tax & Legal (m/w/d) · Praktikant Accounting & Regulatory Advisory - Financial Services (w/m/d) · Praktikant Finance Transformation / Consulting (m/w/d)"
- },
- {
-  "id": "neu-2026-12-06",
-  "datum": "2026-12-06",
-  "art": "neu",
-  "titel": "9 neue Stellen heute",
-  "text": "PwC (5), VistaroX GmbH (1), BCG (1), Ottobock SE & Co. KGaA (1), Steuerberater Natalia Karnaukh (1)"
- },
- {
-  "id": "neu-2026-12-06-PwC",
-  "datum": "2026-12-06",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikum Mergers & Acquisitions Energy (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
  }
 ]
