@@ -3,16 +3,33 @@
   "id": "neu-2026-12-17",
   "datum": "2026-12-17",
   "art": "neu",
-  "titel": "7 neue Stellen heute",
-  "text": "PwC (5), Tchibo GmbH Abteilung HRO/HRO-P (2)"
+  "titel": "27 neue Stellen heute",
+  "text": "PwC (11), Deloitte (7), Bosch (2), Tchibo GmbH Abteilung HRO/HRO-P (2), Mercedes-Benz Group AG (2), LBBW (1)"
  },
  {
   "id": "neu-2026-12-17-PwC",
   "datum": "2026-12-17",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d) · Praktikum / Werkstudent Transfer Pricing (w/m/d)"
+  "titel": "PwC hat 11 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+ },
+ {
+  "id": "neu-2026-12-17-Deloitte",
+  "datum": "2026-12-17",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent IT-Audit - Financial Services (m/w/d) · Praktikant / Werkstudent Financial Solutions / Risk (m/w/d) · Praktikant / Werkstudent Global Trade Advisory - Indirect Tax (m/w/d)"
+ },
+ {
+  "id": "presse-6412574",
+  "art": "presse",
+  "datum": "2026-12-17",
+  "titel": "Interhyp: Das bedeutet der EZB-Entscheid für die Bauzinsen - Verhandlungsmacht der Käufer steigt",
+  "text": "Die Europäische Zentralbank (EZB) hat den Leitzins um 0,25 Prozentpunkte auf 2,75 Prozent angehoben. \"Für Kaufinteressierte ändert die Entscheidung der EZB wenig, denn die Märkte hatten fest mit ihr …",
+  "url": "https://www.presseportal.de/pm/12620/6412574",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6412029",
@@ -103,28 +120,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 55, Deloitte 10 folgen dahinter."
+  "text": "PwC 61, Deloitte 11 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-17",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 71 · Steuern 37 · Wirtschaftsprüfung 33 · Banking 11 · Controlling & Finance 7"
+  "text": "Beratung 73 · Steuern 37 · Wirtschaftsprüfung 37 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-17",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 74 · Düsseldorf 70 · Frankfurt 68 · Berlin 65 · Hamburg 49 · Stuttgart 45"
+  "text": "München 79 · Düsseldorf 76 · Frankfurt 75 · Berlin 71 · Hamburg 55 · Stuttgart 48"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-17",
   "art": "lage",
-  "titel": "99 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 355 Stellen in der App."
+  "titel": "98 Praktika und 68 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 367 Stellen in der App."
  },
  {
   "id": "neu-2026-12-16",
