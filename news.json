@@ -3,16 +3,8 @@
   "id": "neu-2026-12-19",
   "datum": "2026-12-19",
   "art": "neu",
-  "titel": "3 neue Stellen heute",
-  "text": "PwC (3)"
- },
- {
-  "id": "neu-2026-12-19-PwC",
-  "datum": "2026-12-19",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum / Werkstudent Public Sector Consulting (w/m/d) · Praktikum / Werkstudent Indirect Tax (w/m/d)"
+  "titel": "2 neue Stellen heute",
+  "text": "PwC (2)"
  },
  {
   "id": "presse-6412977",
@@ -121,28 +113,36 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 61, Deloitte 12 folgen dahinter."
+  "text": "PwC 58, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-19",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 72 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 14 · Controlling & Finance 7"
+  "text": "Beratung 71 · Steuern 38 · Wirtschaftsprüfung 35 · Banking 14 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-19",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 80 · Frankfurt 77 · Düsseldorf 76 · Berlin 72 · Hamburg 56 · Stuttgart 49"
+  "text": "München 79 · Frankfurt 75 · Düsseldorf 74 · Berlin 70 · Hamburg 54 · Stuttgart 48"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-19",
   "art": "lage",
-  "titel": "102 Praktika und 66 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 368 Stellen in der App."
+  "titel": "101 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 365 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-19-PwC",
+  "datum": "2026-12-19",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum / Werkstudent Public Sector Consulting (w/m/d) · Praktikum / Werkstudent Indirect Tax (w/m/d)"
  },
  {
   "id": "neu-2026-12-18",
@@ -287,12 +287,5 @@
   "firma": "Deloitte",
   "titel": "Deloitte hat 5 neue Stellen ausgeschrieben",
   "text": "Praktikant M&A - Transaction Diligence (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent IT Risikomanagement / Financial Services (m/w/d)"
- },
- {
-  "id": "neu-2026-12-09",
-  "datum": "2026-12-09",
-  "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (2), Mercedes-Benz Group AG (1), DTD Dental Team Deutschland GmbH (1), plusserver GmbH (1), Celonis (1), Banxware (1)"
  }
 ]
