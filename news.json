@@ -3,8 +3,8 @@
   "id": "neu-2026-12-20",
   "datum": "2026-12-20",
   "art": "neu",
-  "titel": "1 neue Stelle heute",
-  "text": "BCG (1)"
+  "titel": "2 neue Stellen heute",
+  "text": "BCG (1), PwC (1)"
  },
  {
   "id": "presse-6412977",
@@ -113,27 +113,27 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 58, Deloitte 12 folgen dahinter."
+  "text": "PwC 59, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-20",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 71 · Steuern 38 · Wirtschaftsprüfung 35 · Banking 14 · Controlling & Finance 7"
+  "text": "Beratung 70 · Steuern 38 · Wirtschaftsprüfung 36 · Banking 14 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-20",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 78 · Frankfurt 75 · Düsseldorf 74 · Berlin 70 · Hamburg 54 · Stuttgart 48"
+  "text": "München 78 · Frankfurt 75 · Düsseldorf 74 · Berlin 69 · Hamburg 54 · Stuttgart 48"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-20",
   "art": "lage",
-  "titel": "100 Praktika und 65 Werkstudentenjobs bei Top-Arbeitgebern",
+  "titel": "101 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
   "text": "Insgesamt 363 Stellen in der App."
  },
  {
