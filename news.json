@@ -3,16 +3,33 @@
   "id": "neu-2026-12-21",
   "datum": "2026-12-21",
   "art": "neu",
-  "titel": "8 neue Stellen heute",
-  "text": "PwC (3), Scalable Capital (2), Bosch (2), PSD Nuernberg (1)"
+  "titel": "15 neue Stellen heute",
+  "text": "Bosch (4), PwC (4), Deloitte (3), Scalable Capital (2), BMW AG (1), PSD Nuernberg (1)"
  },
  {
   "id": "neu-2026-12-21-PwC",
   "datum": "2026-12-21",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Customs, Excise & International Trade (w/m/d) · Praktikant / Werkstudent Financial Services Consulting - Finance, Reporting & Sustainability (w/m/d)"
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Werkstudent Digital Transformation (w/m/d) · Praktikum / Werkstudent Customs, Excise & International Trade (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-21-Deloitte",
+  "datum": "2026-12-21",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikant AI Governance in Pharma & MedTech (m/w/d) · Praktikant / Werkstudent Fördermittelberatung - Business Tax (m/w/d) · Praktikant Performance Improvement & Restructuring Schwerpunkt Finanzielle Restrukturierung (m/w/d)"
+ },
+ {
+  "id": "presse-6414770",
+  "art": "presse",
+  "datum": "2026-12-21",
+  "titel": "KfW IPEX-Bank arrangiert Milliardenfinanzierung von vier MSC-Kreuzfahrtschiffen",
+  "text": "- Vier Hochseekreuzfahrtschiffe für MSC Cruises entstehen bei der Meyer Werft in Papenburg - Die Finanzierung erfolgt über eine neue, von der KfW IPEX-Bank entwickelte kombinierte Anzahlungs- und …",
+  "url": "https://www.presseportal.de/pm/69662/6414770",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6412977",
@@ -60,15 +77,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6407447",
-  "art": "presse",
-  "datum": "2026-12-10",
-  "titel": "Digitaler Euro: Politische Einigung steht / eine erfolgreiche Umsetzung braucht nun zielführende Rahmenbedingungen",
-  "text": "Gesetzgeber und Europäische Zentralbank (EZB) möchten mit dem digitalen Euro ein neues Verfahren zum Bezahlen im Einzelhandel etablieren. Banken und Sparkassen sollen den digitalen Euro in einigen …",
-  "url": "https://www.presseportal.de/pm/113844/6407447",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6406044",
   "art": "presse",
   "datum": "2026-12-08",
@@ -112,28 +120,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 58, Deloitte 12 folgen dahinter."
+  "text": "PwC 57, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-21",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 68 · Steuern 39 · Wirtschaftsprüfung 37 · Banking 13 · Controlling & Finance 7"
+  "text": "Beratung 66 · Steuern 39 · Wirtschaftsprüfung 37 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-21",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 78 · Düsseldorf 74 · Frankfurt 74 · Berlin 68 · Hamburg 53 · Stuttgart 47"
+  "text": "München 75 · Düsseldorf 73 · Frankfurt 73 · Berlin 66 · Hamburg 53 · Stuttgart 46"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-21",
   "art": "lage",
-  "titel": "102 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 361 Stellen in der App."
+  "titel": "101 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 357 Stellen in der App."
  },
  {
   "id": "neu-2026-12-20",
