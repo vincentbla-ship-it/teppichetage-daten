@@ -1,18 +1,18 @@
 [
  {
-  "id": "neu-2026-12-20",
-  "datum": "2026-12-20",
+  "id": "neu-2026-12-21",
+  "datum": "2026-12-21",
   "art": "neu",
-  "titel": "6 neue Stellen heute",
-  "text": "PwC (4), BCG (2)"
+  "titel": "8 neue Stellen heute",
+  "text": "PwC (3), Scalable Capital (2), Bosch (2), PSD Nuernberg (1)"
  },
  {
-  "id": "neu-2026-12-20-PwC",
-  "datum": "2026-12-20",
+  "id": "neu-2026-12-21-PwC",
+  "datum": "2026-12-21",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Werkstudent Health & Wellbeing (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Customs, Excise & International Trade (w/m/d) · Praktikant / Werkstudent Financial Services Consulting - Finance, Reporting & Sustainability (w/m/d)"
  },
  {
   "id": "presse-6412977",
@@ -69,15 +69,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6407179",
-  "art": "presse",
-  "datum": "2026-12-10",
-  "titel": "UmweltBank erwartet nach erfolgreicher Transformation deutlich reduzierte aufsichtliche Kapitalanforderungen; Geschärfte Strategie legt den Fokus weiterhin auf nachhaltiges Wachstum",
-  "text": "- UmweltBank setzt mit geschärfter Strategie den eingeschlagenen Wachstumskurs fort und will das Ertragspotenzial in den Folgejahren konsequent realisieren - Kreditneugeschäft soll bei klaren risiko …",
-  "url": "https://www.presseportal.de/pm/16424/6407179",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6406044",
   "art": "presse",
   "datum": "2026-12-08",
@@ -117,32 +108,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 59, Deloitte 12 folgen dahinter."
+  "text": "PwC 58, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 70 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 14 · Controlling & Finance 7"
+  "text": "Beratung 68 · Steuern 39 · Wirtschaftsprüfung 37 · Banking 13 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 78 · Düsseldorf 74 · Frankfurt 74 · Berlin 69 · Hamburg 53 · Stuttgart 48"
+  "text": "München 78 · Düsseldorf 74 · Frankfurt 74 · Berlin 68 · Hamburg 53 · Stuttgart 47"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "art": "lage",
-  "titel": "101 Praktika und 65 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 364 Stellen in der App."
+  "titel": "102 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 361 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-20",
+  "datum": "2026-12-20",
+  "art": "neu",
+  "titel": "6 neue Stellen heute",
+  "text": "PwC (4), BCG (2)"
+ },
+ {
+  "id": "neu-2026-12-20-PwC",
+  "datum": "2026-12-20",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Werkstudent Health & Wellbeing (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
  },
  {
   "id": "neu-2026-12-19",
@@ -279,20 +285,5 @@
   "firma": "Deloitte",
   "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
   "text": "Praktikant / Werkstudent MINT - Tax (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
- },
- {
-  "id": "neu-2026-12-11-PwC",
-  "datum": "2026-12-11",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikum GenAI Business Development (w/m/d) · Praktikum energiewirtschaftliche Prüfung und Beratung (w/m/d) · Praktikum / Werkstudent Public Sector Consulting (w/m/d)"
- },
- {
-  "id": "neu-2026-12-10",
-  "datum": "2026-12-10",
-  "art": "neu",
-  "titel": "16 neue Stellen heute",
-  "text": "Deloitte (5), Bosch (2), Mercedes-Benz Group AG (2), PwC (2), Strategy& (1), DIS AG Stuttgart (1)"
  }
 ]
