@@ -1,26 +1,27 @@
 [
  {
-  "id": "neu-2026-12-21",
-  "datum": "2026-12-21",
+  "id": "neu-2026-12-22",
+  "datum": "2026-12-22",
   "art": "neu",
-  "titel": "15 neue Stellen heute",
-  "text": "Bosch (4), PwC (4), Deloitte (3), Scalable Capital (2), BMW AG (1), PSD Nuernberg (1)"
+  "titel": "10 neue Stellen heute",
+  "text": "PwC (5), Bosch (2), Scalable Capital (1), BCG (1), Robert Bosch GmbH (1)"
  },
  {
-  "id": "neu-2026-12-21-PwC",
-  "datum": "2026-12-21",
+  "id": "neu-2026-12-22-PwC",
+  "datum": "2026-12-22",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Werkstudent Digital Transformation (w/m/d) · Praktikum / Werkstudent Customs, Excise & International Trade (w/m/d)"
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
  },
  {
-  "id": "neu-2026-12-21-Deloitte",
-  "datum": "2026-12-21",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikant AI Governance in Pharma & MedTech (m/w/d) · Praktikant / Werkstudent Fördermittelberatung - Business Tax (m/w/d) · Praktikant Performance Improvement & Restructuring Schwerpunkt Finanzielle Restrukturierung (m/w/d)"
+  "id": "presse-6414881",
+  "art": "presse",
+  "datum": "2026-12-22",
+  "titel": "Bauzinsen 2027: Jetzt ein Haus kaufen oder auf niedrigere Zinsen warten?",
+  "text": "Der Sparda-Verband erwartet für 2027 weitgehend stabile Bauzinsen. Ob sich Warten auf niedrigere Zinsen lohnt, hängt jedoch auch von der Entwicklung der Kaufpreise ab. Eine Modellrechnung zeigt: Ein …",
+  "url": "https://www.presseportal.de/pm/153584/6414881",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6414770",
@@ -116,32 +117,55 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-21",
+  "datum": "2026-12-22",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 57, Deloitte 12 folgen dahinter."
+  "text": "PwC 60, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-21",
+  "datum": "2026-12-22",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 66 · Steuern 39 · Wirtschaftsprüfung 37 · Banking 12 · Controlling & Finance 7"
+  "text": "Beratung 70 · Steuern 39 · Wirtschaftsprüfung 37 · Banking 13 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-21",
+  "datum": "2026-12-22",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 75 · Düsseldorf 73 · Frankfurt 73 · Berlin 66 · Hamburg 53 · Stuttgart 46"
+  "text": "München 79 · Frankfurt 77 · Düsseldorf 76 · Berlin 70 · Hamburg 55 · Stuttgart 49"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-21",
+  "datum": "2026-12-22",
   "art": "lage",
-  "titel": "101 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 357 Stellen in der App."
+  "titel": "104 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 359 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-21",
+  "datum": "2026-12-21",
+  "art": "neu",
+  "titel": "15 neue Stellen heute",
+  "text": "Bosch (4), PwC (4), Deloitte (3), Scalable Capital (2), BMW AG (1), PSD Nuernberg (1)"
+ },
+ {
+  "id": "neu-2026-12-21-PwC",
+  "datum": "2026-12-21",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Werkstudent Digital Transformation (w/m/d) · Praktikum / Werkstudent Customs, Excise & International Trade (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-21-Deloitte",
+  "datum": "2026-12-21",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikant AI Governance in Pharma & MedTech (m/w/d) · Praktikant / Werkstudent Fördermittelberatung - Business Tax (m/w/d) · Praktikant Performance Improvement & Restructuring Schwerpunkt Finanzielle Restrukturierung (m/w/d)"
  },
  {
   "id": "neu-2026-12-20",
@@ -270,28 +294,5 @@
   "art": "neu",
   "titel": "6 neue Stellen heute",
   "text": "PwC (6)"
- },
- {
-  "id": "neu-2026-12-12-PwC",
-  "datum": "2026-12-12",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
- },
- {
-  "id": "neu-2026-12-11",
-  "datum": "2026-12-11",
-  "art": "neu",
-  "titel": "16 neue Stellen heute",
-  "text": "Deloitte (7), PwC (3), Raisin (1), Roland Berger (1), Scalable Capital (1), Bosch (1)"
- },
- {
-  "id": "neu-2026-12-11-Deloitte",
-  "datum": "2026-12-11",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent MINT - Tax (m/w/d) · Praktikant / Werkstudent Versicherungssektor - Financial Services (m/w/d) · Praktikant / Werkstudent IT Audit & IT Assurance - Data Analytics (m/w/d)"
  }
 ]
