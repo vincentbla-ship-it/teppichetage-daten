@@ -3,16 +3,33 @@
   "id": "neu-2026-12-22",
   "datum": "2026-12-22",
   "art": "neu",
-  "titel": "10 neue Stellen heute",
-  "text": "PwC (5), Bosch (2), Scalable Capital (1), BCG (1), Robert Bosch GmbH (1)"
+  "titel": "19 neue Stellen heute",
+  "text": "Deloitte (8), PwC (6), Bosch (2), Scalable Capital (1), BCG (1), Robert Bosch GmbH (1)"
+ },
+ {
+  "id": "neu-2026-12-22-Deloitte",
+  "datum": "2026-12-22",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 8 neue Stellen ausgeschrieben",
+  "text": "Praktikant Public Sector (m/w/d) · Praktikant / Werkstudent Financial Services (m/w/d) · Werkstudent / Praktikant Regulatory & Compliance (m/w/d)"
  },
  {
   "id": "neu-2026-12-22-PwC",
   "datum": "2026-12-22",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
+ },
+ {
+  "id": "presse-6415387",
+  "art": "presse",
+  "datum": "2026-12-22",
+  "titel": "Aufsichtliche Kapitalanforderungen an die UmweltBank AG deutlich gesenkt",
+  "text": "Die UmweltBank geht mit Rückenwind auf das Geschäftsjahresende zu. Die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) hat im Rahmen des aufsichtlichen Überprüfungs- und Bewertungsprozesses …",
+  "url": "https://www.presseportal.de/pm/16424/6415387",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6414881",
@@ -69,15 +86,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6409453",
-  "art": "presse",
-  "datum": "2026-12-14",
-  "titel": "Deutsche Kreditwirtschaft: Mindestreserve darf nicht zum Instrument der Ergebnissteuerung von Notenbanken werden",
-  "text": "Anlässlich der anhaltenden Diskussion um die Mindestreserve und im Vorfeld der nächsten Sitzung des EZB-Rats warnt die Deutsche Kreditwirtschaft (DK) erneut vor einer Erhöhung des unverzinsten …",
-  "url": "https://www.presseportal.de/pm/113844/6409453",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6406044",
   "art": "presse",
   "datum": "2026-12-08",
@@ -121,28 +129,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 60, Deloitte 12 folgen dahinter."
+  "text": "PwC 58, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-22",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 70 · Steuern 39 · Wirtschaftsprüfung 37 · Banking 13 · Controlling & Finance 7"
+  "text": "Beratung 67 · Wirtschaftsprüfung 38 · Steuern 37 · Banking 14 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-22",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 79 · Frankfurt 77 · Düsseldorf 76 · Berlin 70 · Hamburg 55 · Stuttgart 49"
+  "text": "München 76 · Düsseldorf 74 · Frankfurt 74 · Berlin 68 · Hamburg 54 · Stuttgart 47"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-22",
   "art": "lage",
-  "titel": "104 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 359 Stellen in der App."
+  "titel": "98 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 347 Stellen in der App."
  },
  {
   "id": "neu-2026-12-21",
