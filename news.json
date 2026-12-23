@@ -3,16 +3,16 @@
   "id": "neu-2026-12-23",
   "datum": "2026-12-23",
   "art": "neu",
-  "titel": "9 neue Stellen heute",
-  "text": "PwC (4), Lazard (2), LBBW (1), Commerzbank AG (1), BCG (1)"
+  "titel": "27 neue Stellen heute",
+  "text": "PwC (11), PricewaterhouseCoopers GmbH WPG (6), FTI Consulting Deutschland GmbH (2), Lazard (2), BCG (2), Deloitte (2)"
  },
  {
   "id": "neu-2026-12-23-PwC",
   "datum": "2026-12-23",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d) · Praktikum Audit Financial Services (w/m/d)"
+  "titel": "PwC hat 11 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
  },
  {
   "id": "presse-6415387",
@@ -121,28 +121,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 54, Deloitte 10 folgen dahinter."
+  "text": "PwC 57, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-23",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 67 · Wirtschaftsprüfung 39 · Steuern 34 · Banking 14 · Controlling & Finance 6"
+  "text": "Beratung 69 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 14 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-23",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 71 · München 69 · Düsseldorf 67 · Berlin 65 · Hamburg 49 · Stuttgart 44"
+  "text": "München 75 · Frankfurt 75 · Düsseldorf 72 · Berlin 67 · Hamburg 51 · Stuttgart 45"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-23",
   "art": "lage",
-  "titel": "100 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 347 Stellen in der App."
+  "titel": "102 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 359 Stellen in der App."
  },
  {
   "id": "neu-2026-12-22",
