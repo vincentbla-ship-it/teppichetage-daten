@@ -1,26 +1,18 @@
 [
  {
-  "id": "neu-2026-12-22",
-  "datum": "2026-12-22",
+  "id": "neu-2026-12-23",
+  "datum": "2026-12-23",
   "art": "neu",
-  "titel": "19 neue Stellen heute",
-  "text": "Deloitte (8), PwC (6), Bosch (2), Scalable Capital (1), BCG (1), Robert Bosch GmbH (1)"
+  "titel": "9 neue Stellen heute",
+  "text": "PwC (4), Lazard (2), LBBW (1), Commerzbank AG (1), BCG (1)"
  },
  {
-  "id": "neu-2026-12-22-Deloitte",
-  "datum": "2026-12-22",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 8 neue Stellen ausgeschrieben",
-  "text": "Praktikant Public Sector (m/w/d) · Praktikant / Werkstudent Financial Services (m/w/d) · Werkstudent / Praktikant Regulatory & Compliance (m/w/d)"
- },
- {
-  "id": "neu-2026-12-22-PwC",
-  "datum": "2026-12-22",
+  "id": "neu-2026-12-23-PwC",
+  "datum": "2026-12-23",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
-  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d) · Praktikum Audit Financial Services (w/m/d)"
  },
  {
   "id": "presse-6415387",
@@ -125,32 +117,55 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-22",
+  "datum": "2026-12-23",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 58, Deloitte 10 folgen dahinter."
+  "text": "PwC 54, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-22",
+  "datum": "2026-12-23",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 67 · Wirtschaftsprüfung 38 · Steuern 37 · Banking 14 · Controlling & Finance 6"
+  "text": "Beratung 67 · Wirtschaftsprüfung 39 · Steuern 34 · Banking 14 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-22",
+  "datum": "2026-12-23",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 76 · Düsseldorf 74 · Frankfurt 74 · Berlin 68 · Hamburg 54 · Stuttgart 47"
+  "text": "Frankfurt 71 · München 69 · Düsseldorf 67 · Berlin 65 · Hamburg 49 · Stuttgart 44"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-22",
+  "datum": "2026-12-23",
   "art": "lage",
-  "titel": "98 Praktika und 64 Werkstudentenjobs bei Top-Arbeitgebern",
+  "titel": "100 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
   "text": "Insgesamt 347 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-22",
+  "datum": "2026-12-22",
+  "art": "neu",
+  "titel": "19 neue Stellen heute",
+  "text": "Deloitte (8), PwC (6), Bosch (2), Scalable Capital (1), BCG (1), Robert Bosch GmbH (1)"
+ },
+ {
+  "id": "neu-2026-12-22-Deloitte",
+  "datum": "2026-12-22",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 8 neue Stellen ausgeschrieben",
+  "text": "Praktikant Public Sector (m/w/d) · Praktikant / Werkstudent Financial Services (m/w/d) · Werkstudent / Praktikant Regulatory & Compliance (m/w/d)"
+ },
+ {
+  "id": "neu-2026-12-22-PwC",
+  "datum": "2026-12-22",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 6 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
  },
  {
   "id": "neu-2026-12-21",
@@ -280,27 +295,5 @@
   "art": "neu",
   "titel": "11 neue Stellen heute",
   "text": "PwC (4), Deloitte (2), Forvis Mazars (1), Bosch (1), Robert Bosch GmbH (1), Berylls (1)"
- },
- {
-  "id": "neu-2026-12-14-PwC",
-  "datum": "2026-12-14",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Financial Due Diligence (w/m/d)"
- },
- {
-  "id": "neu-2026-12-13",
-  "datum": "2026-12-13",
-  "art": "neu",
-  "titel": "6 neue Stellen heute",
-  "text": "Deloitte (2), Jungheinrich Moosburg AG & Co. KG (1), Eberspächer Gruppe GmbH & Co. KG (1), BCG (1), PwC (1)"
- },
- {
-  "id": "neu-2026-12-12",
-  "datum": "2026-12-12",
-  "art": "neu",
-  "titel": "6 neue Stellen heute",
-  "text": "PwC (6)"
  }
 ]
