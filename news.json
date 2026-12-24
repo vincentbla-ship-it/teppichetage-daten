@@ -3,16 +3,16 @@
   "id": "neu-2026-12-24",
   "datum": "2026-12-24",
   "art": "neu",
-  "titel": "4 neue Stellen heute",
-  "text": "PwC (4)"
+  "titel": "6 neue Stellen heute",
+  "text": "PwC (5), BCG (1)"
  },
  {
   "id": "neu-2026-12-24-PwC",
   "datum": "2026-12-24",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Praktikum Agentic Venture Scouting & Sales (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum / Werkstudent Finance & Treasury Management (w/m/d)"
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum GenAI Business Development (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d)"
  },
  {
   "id": "presse-6415387",
@@ -121,28 +121,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 59, Deloitte 10 folgen dahinter."
+  "text": "PwC 55, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-24",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 67 · Wirtschaftsprüfung 39 · Steuern 36 · Banking 14 · Controlling & Finance 8"
+  "text": "Beratung 65 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 13 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-24",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 77 · München 75 · Düsseldorf 73 · Berlin 68 · Hamburg 54 · Stuttgart 46"
+  "text": "Frankfurt 73 · München 72 · Düsseldorf 68 · Berlin 66 · Hamburg 49 · Stuttgart 46"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-24",
   "art": "lage",
-  "titel": "102 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 357 Stellen in der App."
+  "titel": "97 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 353 Stellen in der App."
  },
  {
   "id": "neu-2026-12-23",
