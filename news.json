@@ -1,18 +1,18 @@
 [
  {
-  "id": "neu-2026-12-23",
-  "datum": "2026-12-23",
+  "id": "neu-2026-12-24",
+  "datum": "2026-12-24",
   "art": "neu",
-  "titel": "27 neue Stellen heute",
-  "text": "PwC (11), PricewaterhouseCoopers GmbH WPG (6), FTI Consulting Deutschland GmbH (2), Lazard (2), BCG (2), Deloitte (2)"
+  "titel": "4 neue Stellen heute",
+  "text": "PwC (4)"
  },
  {
-  "id": "neu-2026-12-23-PwC",
-  "datum": "2026-12-23",
+  "id": "neu-2026-12-24-PwC",
+  "datum": "2026-12-24",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 11 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Agentic Venture Scouting & Sales (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum / Werkstudent Finance & Treasury Management (w/m/d)"
  },
  {
   "id": "presse-6415387",
@@ -117,32 +117,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 57, Deloitte 10 folgen dahinter."
+  "text": "PwC 59, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 69 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 14 · Controlling & Finance 7"
+  "text": "Beratung 67 · Wirtschaftsprüfung 39 · Steuern 36 · Banking 14 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 75 · Frankfurt 75 · Düsseldorf 72 · Berlin 67 · Hamburg 51 · Stuttgart 45"
+  "text": "Frankfurt 77 · München 75 · Düsseldorf 73 · Berlin 68 · Hamburg 54 · Stuttgart 46"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "art": "lage",
   "titel": "102 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 359 Stellen in der App."
+  "text": "Insgesamt 357 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-23",
+  "datum": "2026-12-23",
+  "art": "neu",
+  "titel": "27 neue Stellen heute",
+  "text": "PwC (11), PricewaterhouseCoopers GmbH WPG (6), FTI Consulting Deutschland GmbH (2), Lazard (2), BCG (2), Deloitte (2)"
+ },
+ {
+  "id": "neu-2026-12-23-PwC",
+  "datum": "2026-12-23",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 11 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
  },
  {
   "id": "neu-2026-12-22",
@@ -280,20 +295,5 @@
   "firma": "PwC",
   "titel": "PwC hat 7 neue Stellen ausgeschrieben",
   "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
- },
- {
-  "id": "neu-2026-12-16-Deloitte",
-  "datum": "2026-12-16",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Investment Management Advisory (m/w/d) · Praktikant / Werkstudent Finance & Accounting, Controlling (m/w/d)"
- },
- {
-  "id": "neu-2026-12-14",
-  "datum": "2026-12-14",
-  "art": "neu",
-  "titel": "11 neue Stellen heute",
-  "text": "PwC (4), Deloitte (2), Forvis Mazars (1), Bosch (1), Robert Bosch GmbH (1), Berylls (1)"
  }
 ]
