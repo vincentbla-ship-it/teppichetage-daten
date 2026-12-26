@@ -3,8 +3,8 @@
   "id": "neu-2026-12-26",
   "datum": "2026-12-26",
   "art": "neu",
-  "titel": "4 neue Stellen heute",
-  "text": "PwC (4)"
+  "titel": "7 neue Stellen heute",
+  "text": "PwC (4), BCG (2), Allianz (1)"
  },
  {
   "id": "neu-2026-12-26-PwC",
@@ -128,21 +128,21 @@
   "datum": "2026-12-26",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 65 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 13 · Controlling & Finance 7"
+  "text": "Beratung 66 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 14 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-26",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 73 · München 71 · Düsseldorf 69 · Berlin 65 · Hamburg 50 · Stuttgart 46"
+  "text": "München 73 · Frankfurt 73 · Düsseldorf 70 · Berlin 65 · Hamburg 50 · Stuttgart 46"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-26",
   "art": "lage",
-  "titel": "97 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 353 Stellen in der App."
+  "titel": "99 Praktika und 63 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 356 Stellen in der App."
  },
  {
   "id": "neu-2026-12-25",
