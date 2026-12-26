@@ -1,18 +1,18 @@
 [
  {
-  "id": "neu-2026-12-25",
-  "datum": "2026-12-25",
+  "id": "neu-2026-12-26",
+  "datum": "2026-12-26",
   "art": "neu",
-  "titel": "7 neue Stellen heute",
-  "text": "PwC (5), Lidl Dienstleistung GmbH & Co. KG (1), BCG (1)"
+  "titel": "4 neue Stellen heute",
+  "text": "PwC (4)"
  },
  {
-  "id": "neu-2026-12-25-PwC",
-  "datum": "2026-12-25",
+  "id": "neu-2026-12-26-PwC",
+  "datum": "2026-12-26",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikum Agentic Venture Scouting & Sales (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Governance, Internal Audit & Compliance Consulting (w/m/d)"
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Financial Services Consulting - Transformation (w/m/d) · Werkstudent Digital Transformation (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
  },
  {
   "id": "presse-6415387",
@@ -117,32 +117,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-25",
+  "datum": "2026-12-26",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 55, Deloitte 10 folgen dahinter."
+  "text": "PwC 56, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-25",
+  "datum": "2026-12-26",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 66 · Wirtschaftsprüfung 37 · Steuern 36 · Banking 14 · Controlling & Finance 8"
+  "text": "Beratung 65 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 13 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-25",
+  "datum": "2026-12-26",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 74 · Frankfurt 72 · Düsseldorf 70 · Berlin 66 · Hamburg 50 · Stuttgart 45"
+  "text": "Frankfurt 73 · München 71 · Düsseldorf 69 · Berlin 65 · Hamburg 50 · Stuttgart 46"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-25",
+  "datum": "2026-12-26",
   "art": "lage",
-  "titel": "100 Praktika und 61 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 355 Stellen in der App."
+  "titel": "97 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 353 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-25",
+  "datum": "2026-12-25",
+  "art": "neu",
+  "titel": "7 neue Stellen heute",
+  "text": "PwC (5), Lidl Dienstleistung GmbH & Co. KG (1), BCG (1)"
+ },
+ {
+  "id": "neu-2026-12-25-PwC",
+  "datum": "2026-12-25",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikum Agentic Venture Scouting & Sales (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum Governance, Internal Audit & Compliance Consulting (w/m/d)"
  },
  {
   "id": "neu-2026-12-24",
@@ -279,21 +294,5 @@
   "art": "neu",
   "titel": "27 neue Stellen heute",
   "text": "PwC (11), Deloitte (7), Bosch (2), Tchibo GmbH Abteilung HRO/HRO-P (2), Mercedes-Benz Group AG (2), LBBW (1)"
- },
- {
-  "id": "neu-2026-12-17-PwC",
-  "datum": "2026-12-17",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 11 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
- },
- {
-  "id": "neu-2026-12-17-Deloitte",
-  "datum": "2026-12-17",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 7 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent IT-Audit - Financial Services (m/w/d) · Praktikant / Werkstudent Financial Solutions / Risk (m/w/d) · Praktikant / Werkstudent Global Trade Advisory - Indirect Tax (m/w/d)"
  }
 ]
