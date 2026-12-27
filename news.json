@@ -3,16 +3,16 @@
   "id": "neu-2026-12-27",
   "datum": "2026-12-27",
   "art": "neu",
-  "titel": "5 neue Stellen heute",
-  "text": "PwC (5)"
+  "titel": "4 neue Stellen heute",
+  "text": "PwC (3), BCG (1)"
  },
  {
   "id": "neu-2026-12-27-PwC",
   "datum": "2026-12-27",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
-  "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
  },
  {
   "id": "presse-6415387",
@@ -121,28 +121,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 59, Deloitte 10 folgen dahinter."
+  "text": "PwC 53, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-27",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 68 · Wirtschaftsprüfung 38 · Steuern 37 · Banking 14 · Controlling & Finance 7"
+  "text": "Beratung 64 · Wirtschaftsprüfung 37 · Steuern 36 · Banking 14 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-27",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 77 · München 74 · Düsseldorf 71 · Berlin 68 · Hamburg 54 · Stuttgart 46"
+  "text": "Frankfurt 72 · München 70 · Düsseldorf 68 · Berlin 64 · Hamburg 50 · Stuttgart 45"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-27",
   "art": "lage",
-  "titel": "102 Praktika und 62 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 358 Stellen in der App."
+  "titel": "99 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 353 Stellen in der App."
  },
  {
   "id": "neu-2026-12-26",
