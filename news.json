@@ -1,18 +1,36 @@
 [
  {
-  "id": "neu-2026-12-27",
-  "datum": "2026-12-27",
+  "id": "neu-2026-12-28",
+  "datum": "2026-12-28",
   "art": "neu",
-  "titel": "4 neue Stellen heute",
-  "text": "PwC (3), BCG (1)"
+  "titel": "7 neue Stellen heute",
+  "text": "PwC (5), HUK - COBURG (1), Commerzbank AG (1)"
  },
  {
-  "id": "neu-2026-12-27-PwC",
-  "datum": "2026-12-27",
+  "id": "neu-2026-12-28-PwC",
+  "datum": "2026-12-28",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
+  "titel": "PwC hat 5 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Audit Financial Services (w/m/d) · Praktikant / Werkstudent Financial Services Consulting - Finance, Reporting & Sustainability (w/m/d)"
+ },
+ {
+  "id": "presse-6416924",
+  "art": "presse",
+  "datum": "2026-12-28",
+  "titel": "Ausblick 2027: wikifolio Trader setzen auf Tech und USA, KI-Blase macht kaum Sorgen",
+  "text": "- Stimmung bleibt positiv: 66 % erwarten eine stärkere Weltwirtschaft, 75 % steigende Unternehmensgewinne - Inflation und Zinsen gelten als größtes Risiko, die Angst vor einer KI-Blase ist gering  …",
+  "url": "https://www.presseportal.de/pm/106029/6416924",
+  "quelle": "presseportal.de"
+ },
+ {
+  "id": "presse-6416913",
+  "art": "presse",
+  "datum": "2026-12-28",
+  "titel": "KfW Research: Biodiversität rückt stärker in den Fokus der deutschen Bevölkerung",
+  "text": "- Knapp ein Drittel der Haushalte weiß, was Biodiversität ist - deutlicher Anstieg seit 2015 - 41 Prozent spüren bereits die Auswirkungen von Naturzerstörung und Tier- und Pflanzensterben - 42 Prozent …",
+  "url": "https://www.presseportal.de/pm/41193/6416913",
+  "quelle": "presseportal.de"
  },
  {
   "id": "presse-6415387",
@@ -39,15 +57,6 @@
   "titel": "KfW IPEX-Bank arrangiert Milliardenfinanzierung von vier MSC-Kreuzfahrtschiffen",
   "text": "- Vier Hochseekreuzfahrtschiffe für MSC Cruises entstehen bei der Meyer Werft in Papenburg - Die Finanzierung erfolgt über eine neue, von der KfW IPEX-Bank entwickelte kombinierte Anzahlungs- und …",
   "url": "https://www.presseportal.de/pm/69662/6414770",
-  "quelle": "presseportal.de"
- },
- {
-  "id": "presse-6412977",
-  "art": "presse",
-  "datum": "2026-12-18",
-  "titel": "DEG mobilisiert institutionelles Kapital für Emerging-Markets-Dachfonds / 3xG Fund investiert in wachstumsstarke Private-Equity-Fonds in Asien, Afrika und Lateinamerika",
-  "text": "DEG - Deutsche Investitions- und Entwicklungsgesellschaft: Köln (ots) - Die DEG - Deutsche Investitions- und Entwicklungsgesellschaft mbH mobilisiert bei institutionellen Anlegern Mittel für …",
-  "url": "https://www.presseportal.de/pm/6681/6412977",
   "quelle": "presseportal.de"
  },
  {
@@ -87,15 +96,6 @@
   "quelle": "presseportal.de"
  },
  {
-  "id": "presse-6404878",
-  "art": "presse",
-  "datum": "2026-12-07",
-  "titel": "KfW Research: Fast die Hälfte der Gründenden nutzt künstliche Intelligenz",
-  "text": "- KI-Helfer wie ChatGPT und Gemini werden bei der Gründung oder Gründungsvorbereitung eingesetzt - Männer nutzen KI-Anwendungen häufiger als Frauen, jüngere Menschen häufiger als ältere - Positiver …",
-  "url": "https://www.presseportal.de/pm/41193/6404878",
-  "quelle": "presseportal.de"
- },
- {
   "id": "presse-6401960",
   "art": "presse",
   "datum": "2026-12-02",
@@ -117,32 +117,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-27",
+  "datum": "2026-12-28",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 63 offene Stellen",
-  "text": "PwC 53, Deloitte 10 folgen dahinter."
+  "text": "PwC 55, Deloitte 10 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-27",
+  "datum": "2026-12-28",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 64 · Wirtschaftsprüfung 37 · Steuern 36 · Banking 14 · Controlling & Finance 8"
+  "text": "Beratung 65 · Wirtschaftsprüfung 39 · Steuern 35 · Banking 13 · Controlling & Finance 8"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-27",
+  "datum": "2026-12-28",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 72 · München 70 · Düsseldorf 68 · Berlin 64 · Hamburg 50 · Stuttgart 45"
+  "text": "Frankfurt 72 · München 71 · Düsseldorf 69 · Berlin 65 · Hamburg 49 · Stuttgart 46"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-27",
+  "datum": "2026-12-28",
   "art": "lage",
-  "titel": "99 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 353 Stellen in der App."
+  "titel": "100 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 355 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-27",
+  "datum": "2026-12-27",
+  "art": "neu",
+  "titel": "4 neue Stellen heute",
+  "text": "PwC (3), BCG (1)"
+ },
+ {
+  "id": "neu-2026-12-27-PwC",
+  "datum": "2026-12-27",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 3 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum Energiewirtschaftliche Beratung (w/m/d)"
  },
  {
   "id": "neu-2026-12-26",
@@ -279,20 +294,5 @@
   "firma": "PwC",
   "titel": "PwC hat 3 neue Stellen ausgeschrieben",
   "text": "Werkstudent - Technology Risk Management (w/m/d) · Praktikum / Werkstudent Public Sector Consulting (w/m/d) · Praktikum / Werkstudent Indirect Tax (w/m/d)"
- },
- {
-  "id": "neu-2026-12-18",
-  "datum": "2026-12-18",
-  "art": "neu",
-  "titel": "25 neue Stellen heute",
-  "text": "PwC (9), EY GmbH & Co. KG WPG (4), Deloitte (4), EY Tax GmbH Steuerberatungsgesellschaft (2), Raisin (1), Scalable Capital (1)"
- },
- {
-  "id": "neu-2026-12-18-PwC",
-  "datum": "2026-12-18",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
-  "text": "Praktikum Business Development & Thought Leadership (w/m/d) · Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
  }
 ]
