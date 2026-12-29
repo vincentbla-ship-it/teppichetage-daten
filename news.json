@@ -3,8 +3,8 @@
   "id": "neu-2026-12-29",
   "datum": "2026-12-29",
   "art": "neu",
-  "titel": "12 neue Stellen heute",
-  "text": "PwC (10), Ecovis Deutschland (1), Raisin (1)"
+  "titel": "22 neue Stellen heute",
+  "text": "PwC (10), Deloitte (9), Ecovis Deutschland (1), Raisin (1), BCG (1)"
  },
  {
   "id": "neu-2026-12-29-PwC",
@@ -12,7 +12,15 @@
   "art": "neu",
   "firma": "PwC",
   "titel": "PwC hat 10 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-29-Deloitte",
+  "datum": "2026-12-29",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 9 neue Stellen ausgeschrieben",
+  "text": "Praktikant Valuation & Modeling (m/w/d) · Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Client Contracting PMO (m/w/d)"
  },
  {
   "id": "presse-6417808",
@@ -130,28 +138,28 @@
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 62 offene Stellen",
-  "text": "PwC 58, Scalable Capital 9 folgen dahinter."
+  "text": "PwC 57, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
   "datum": "2026-12-29",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 67 · Wirtschaftsprüfung 39 · Steuern 35 · Banking 13 · Controlling & Finance 6"
+  "text": "Beratung 69 · Wirtschaftsprüfung 39 · Steuern 37 · Banking 12 · Controlling & Finance 6"
  },
  {
   "id": "lage-stadt",
   "datum": "2026-12-29",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 73 · München 72 · Düsseldorf 70 · Berlin 65 · Hamburg 50 · Stuttgart 43"
+  "text": "Frankfurt 75 · München 73 · Düsseldorf 73 · Berlin 68 · Hamburg 53 · Stuttgart 47"
  },
  {
   "id": "lage-art",
   "datum": "2026-12-29",
   "art": "lage",
-  "titel": "101 Praktika und 59 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 356 Stellen in der App."
+  "titel": "103 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 359 Stellen in der App."
  },
  {
   "id": "neu-2026-12-28",
