@@ -1,26 +1,18 @@
 [
  {
-  "id": "neu-2026-12-29",
-  "datum": "2026-12-29",
+  "id": "neu-2026-12-30",
+  "datum": "2026-12-30",
   "art": "neu",
-  "titel": "22 neue Stellen heute",
-  "text": "PwC (10), Deloitte (9), Ecovis Deutschland (1), Raisin (1), BCG (1)"
+  "titel": "7 neue Stellen heute",
+  "text": "PwC (4), Tchibo GmbH Abteilung HRO/HRO-P (1), BCG (1), EY (1)"
  },
  {
-  "id": "neu-2026-12-29-PwC",
-  "datum": "2026-12-29",
+  "id": "neu-2026-12-30-PwC",
+  "datum": "2026-12-30",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 10 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
- },
- {
-  "id": "neu-2026-12-29-Deloitte",
-  "datum": "2026-12-29",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 9 neue Stellen ausgeschrieben",
-  "text": "Praktikant Valuation & Modeling (m/w/d) · Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Client Contracting PMO (m/w/d)"
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Sales & Business Development - Customer Growth & AI (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d) · Praktikum / Werkstudent Public Sector Consulting (w/m/d)"
  },
  {
   "id": "presse-6417808",
@@ -134,7 +126,7 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2026-12-29",
+  "datum": "2026-12-30",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 62 offene Stellen",
@@ -142,24 +134,47 @@
  },
  {
   "id": "lage-bereich",
-  "datum": "2026-12-29",
+  "datum": "2026-12-30",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 69 · Wirtschaftsprüfung 39 · Steuern 37 · Banking 12 · Controlling & Finance 6"
+  "text": "Beratung 69 · Steuern 38 · Wirtschaftsprüfung 37 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2026-12-29",
+  "datum": "2026-12-30",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "Frankfurt 75 · München 73 · Düsseldorf 73 · Berlin 68 · Hamburg 53 · Stuttgart 47"
+  "text": "München 76 · Frankfurt 75 · Düsseldorf 74 · Berlin 69 · Hamburg 54 · Stuttgart 48"
  },
  {
   "id": "lage-art",
-  "datum": "2026-12-29",
+  "datum": "2026-12-30",
   "art": "lage",
-  "titel": "103 Praktika und 60 Werkstudentenjobs bei Top-Arbeitgebern",
+  "titel": "102 Praktika und 61 Werkstudentenjobs bei Top-Arbeitgebern",
   "text": "Insgesamt 359 Stellen in der App."
+ },
+ {
+  "id": "neu-2026-12-29",
+  "datum": "2026-12-29",
+  "art": "neu",
+  "titel": "22 neue Stellen heute",
+  "text": "PwC (10), Deloitte (9), Ecovis Deutschland (1), Raisin (1), BCG (1)"
+ },
+ {
+  "id": "neu-2026-12-29-PwC",
+  "datum": "2026-12-29",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 10 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d)"
+ },
+ {
+  "id": "neu-2026-12-29-Deloitte",
+  "datum": "2026-12-29",
+  "art": "neu",
+  "firma": "Deloitte",
+  "titel": "Deloitte hat 9 neue Stellen ausgeschrieben",
+  "text": "Praktikant Valuation & Modeling (m/w/d) · Praktikant Finance Transformation / Consulting (m/w/d) · Praktikant Client Contracting PMO (m/w/d)"
  },
  {
   "id": "neu-2026-12-28",
@@ -288,28 +303,5 @@
   "firma": "PwC",
   "titel": "PwC hat 4 neue Stellen ausgeschrieben",
   "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Werkstudent Digital Transformation (w/m/d) · Praktikum / Werkstudent Customs, Excise & International Trade (w/m/d)"
- },
- {
-  "id": "neu-2026-12-21-Deloitte",
-  "datum": "2026-12-21",
-  "art": "neu",
-  "firma": "Deloitte",
-  "titel": "Deloitte hat 3 neue Stellen ausgeschrieben",
-  "text": "Praktikant AI Governance in Pharma & MedTech (m/w/d) · Praktikant / Werkstudent Fördermittelberatung - Business Tax (m/w/d) · Praktikant Performance Improvement & Restructuring Schwerpunkt Finanzielle Restrukturierung (m/w/d)"
- },
- {
-  "id": "neu-2026-12-20",
-  "datum": "2026-12-20",
-  "art": "neu",
-  "titel": "6 neue Stellen heute",
-  "text": "PwC (4), BCG (2)"
- },
- {
-  "id": "neu-2026-12-20-PwC",
-  "datum": "2026-12-20",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
-  "text": "Werkstudent Health & Wellbeing (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability · Praktikum Innovationsprojekte (w/m/d)"
  }
 ]
