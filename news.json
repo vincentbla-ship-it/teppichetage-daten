@@ -1,18 +1,18 @@
 [
  {
-  "id": "neu-2027-01-01",
-  "datum": "2027-01-01",
+  "id": "neu-2027-01-02",
+  "datum": "2027-01-02",
   "art": "neu",
-  "titel": "11 neue Stellen heute",
-  "text": "PwC (9), Ottobock SE & Co. KGaA (1), BCG (1)"
+  "titel": "4 neue Stellen heute",
+  "text": "PwC (4)"
  },
  {
-  "id": "neu-2027-01-01-PwC",
-  "datum": "2027-01-01",
+  "id": "neu-2027-01-02-PwC",
+  "datum": "2027-01-02",
   "art": "neu",
   "firma": "PwC",
-  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
-  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
+  "titel": "PwC hat 4 neue Stellen ausgeschrieben",
+  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Werkstudent - Technology Risk Management (w/m/d) · Praktikum / Werkstudent Finance & Treasury Management (w/m/d)"
  },
  {
   "id": "presse-6417808",
@@ -126,32 +126,47 @@
  },
  {
   "id": "lage-firma",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
   "art": "lage",
   "firma": "EY",
   "titel": "EY sucht gerade am meisten: 62 offene Stellen",
-  "text": "PwC 55, Deloitte 12 folgen dahinter."
+  "text": "PwC 56, Deloitte 12 folgen dahinter."
  },
  {
   "id": "lage-bereich",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
   "art": "lage",
   "titel": "Wo es gerade die meisten Stellen gibt",
-  "text": "Beratung 70 · Wirtschaftsprüfung 37 · Steuern 37 · Banking 12 · Controlling & Finance 6"
+  "text": "Beratung 66 · Wirtschaftsprüfung 38 · Steuern 37 · Banking 12 · Controlling & Finance 7"
  },
  {
   "id": "lage-stadt",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
   "art": "lage",
   "titel": "Die Städte mit den meisten Stellen",
-  "text": "München 74 · Frankfurt 74 · Düsseldorf 71 · Berlin 67 · Hamburg 52 · Stuttgart 46"
+  "text": "Frankfurt 75 · München 74 · Düsseldorf 73 · Berlin 69 · Hamburg 53 · Stuttgart 47"
  },
  {
   "id": "lage-art",
-  "datum": "2027-01-01",
+  "datum": "2027-01-02",
   "art": "lage",
-  "titel": "103 Praktika und 59 Werkstudentenjobs bei Top-Arbeitgebern",
-  "text": "Insgesamt 354 Stellen in der App."
+  "titel": "102 Praktika und 58 Werkstudentenjobs bei Top-Arbeitgebern",
+  "text": "Insgesamt 352 Stellen in der App."
+ },
+ {
+  "id": "neu-2027-01-01",
+  "datum": "2027-01-01",
+  "art": "neu",
+  "titel": "11 neue Stellen heute",
+  "text": "PwC (9), Ottobock SE & Co. KGaA (1), BCG (1)"
+ },
+ {
+  "id": "neu-2027-01-01-PwC",
+  "datum": "2027-01-01",
+  "art": "neu",
+  "firma": "PwC",
+  "titel": "PwC hat 9 neue Stellen ausgeschrieben",
+  "text": "Praktikant / Werkstudent Cloud Transformation (w/m/d) · Praktikum Financial Services Consulting - Transformation (w/m/d) · Praktikant / Werkstudent Financial Services Assurance - Finance, Reporting & Sustainability"
  },
  {
   "id": "neu-2026-12-31",
@@ -287,20 +302,5 @@
   "art": "neu",
   "titel": "27 neue Stellen heute",
   "text": "PwC (11), PricewaterhouseCoopers GmbH WPG (6), FTI Consulting Deutschland GmbH (2), Lazard (2), BCG (2), Deloitte (2)"
- },
- {
-  "id": "neu-2026-12-23-PwC",
-  "datum": "2026-12-23",
-  "art": "neu",
-  "firma": "PwC",
-  "titel": "PwC hat 11 neue Stellen ausgeschrieben",
-  "text": "Praktikum Forensic Investigations, Crisis & Corporate Security (w/m/d) · Praktikum Innovationsprojekte (w/m/d) · Praktikum Proposals & Bid Management (w/m/d)"
- },
- {
-  "id": "neu-2026-12-22",
-  "datum": "2026-12-22",
-  "art": "neu",
-  "titel": "19 neue Stellen heute",
-  "text": "Deloitte (8), PwC (6), Bosch (2), Scalable Capital (1), BCG (1), Robert Bosch GmbH (1)"
  }
 ]
